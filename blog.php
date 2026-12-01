@@ -284,7 +284,7 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             border-bottom: 1px solid #e2e8f0;
             padding: 16px 0;
             position: sticky;
-            top: 68px;
+            top: var(--blg-sticky-top, 52px);
             z-index: 1020;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
         }
@@ -364,6 +364,9 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             background: #e2e8f0;
         }
         .blg-featured-img-wrap img {
+            position: absolute;
+            inset: 0;
+            display: block;
             width: 100%;
             height: 100%;
             object-fit: cover;
@@ -385,6 +388,7 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             letter-spacing: 0.5px;
             text-transform: uppercase;
             box-shadow: 0 4px 12px rgba(217, 119, 6, 0.3);
+            z-index: 2;
             display: inline-flex;
             align-items: center;
             gap: 6px;
@@ -670,6 +674,10 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             .blg-hero h1 {
                 font-size: 2.1rem;
             }
+            .blg-featured-img-wrap {
+                height: 220px;
+                min-height: 0;
+            }
             .blg-featured-body {
                 padding: 28px 24px;
             }
@@ -924,6 +932,23 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             } else {
                 reveals.forEach(el => el.classList.add('is-revealed'));
             }
+        }
+
+        // --- 1b. Keep sticky category filter bar flush below sticky site header ---
+        const stickyHeader = document.getElementById('siteHeaderSticky');
+        const filterBar = document.querySelector('.blg-filter-bar');
+        function syncFilterBarOffset() {
+            if (!stickyHeader || !filterBar) return;
+            const headerHeight = stickyHeader.getBoundingClientRect().height;
+            if (headerHeight > 0) {
+                filterBar.style.setProperty('--blg-sticky-top', Math.floor(headerHeight) + 'px');
+            }
+        }
+        syncFilterBarOffset();
+        window.addEventListener('resize', syncFilterBarOffset);
+        window.addEventListener('load', syncFilterBarOffset);
+        if (window.ResizeObserver && stickyHeader) {
+            new ResizeObserver(syncFilterBarOffset).observe(stickyHeader);
         }
 
         // --- 2. Live Search & Category Filtering ---

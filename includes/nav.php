@@ -237,18 +237,18 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
 .site-drawer {
     position: fixed;
     top: 0;
-    right: -320px;
+    left: -320px;
     width: 300px;
     height: 100%;
     background: #ffffff;
     z-index: 1090;
-    box-shadow: -4px 0 25px rgba(0, 0, 0, 0.15);
-    transition: right 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 4px 0 25px rgba(0, 0, 0, 0.15);
+    transition: left 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     display: flex;
     flex-direction: column;
 }
 .site-drawer.open {
-    right: 0 !important;
+    left: 0 !important;
 }
 .site-drawer-header {
     padding: 20px;
@@ -322,8 +322,19 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
 }
 @media (max-width: 767px) {
     .announcement-bar,
-    .navbar {
+    body.home-page .navbar {
         display: none !important;
+    }
+    body:not(.home-page) .site-header-sticky .navbar {
+        padding: 8px 0 !important;
+    }
+    body:not(.home-page) .desktop-nav-brand {
+        font-size: 22px !important;
+    }
+    body:not(.home-page) .d-lg-none .login-header-btn {
+        width: auto !important;
+        padding: 5px 14px !important;
+        font-size: 12px !important;
     }
 }
 </style>
@@ -371,7 +382,11 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
     <!-- Main Top Navbar (Responsive for Desktop, Tablet, and Mobile) -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-0" id="mainSiteNavbar">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="<?php echo $basePath; ?>./" style="text-decoration: none;">
+            <div class="d-flex align-items-center gap-2">
+                <button class="navbar-toggler d-lg-none border-0 p-1" type="button" onclick="openSiteDrawer()" aria-label="Toggle navigation" style="box-shadow:none;">
+                    <i class="fas fa-bars" style="font-size:20px; color:#4f46e5;"></i>
+                </button>
+                <a class="navbar-brand fw-bold me-0" href="<?php echo $basePath; ?>./" style="text-decoration: none;">
                 <?php 
                 $webLogo = get_site_logo('website', $basePath);
                 if (!empty($webLogo)): ?>
@@ -380,12 +395,10 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
                     <span class="desktop-nav-brand"><i class="fas fa-cut me-1" style="color:#6366f1;"></i> Tai<span style="color:#6366f1;">lor</span></span>
                 <?php endif; ?>
             </a>
+            </div>
             
-            <div class="d-flex align-items-center d-lg-none gap-2">
+            <div class="d-flex align-items-center d-lg-none">
                 <a href="<?php echo $basePath; ?>admin/login.php" class="btn btn-sm login-header-btn px-2 py-1" style="font-size:12px;">Login</a>
-                <button class="navbar-toggler border-0 p-1" type="button" onclick="openSiteDrawer()" aria-label="Toggle navigation" style="box-shadow:none;">
-                    <i class="fas fa-bars" style="font-size:20px; color:#4f46e5;"></i>
-                </button>
             </div>
             
             <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">

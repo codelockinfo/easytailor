@@ -78,8 +78,20 @@ if (file_exists(__DIR__ . '/config/config.php')) {
             max-width: 340px !important;
             scroll-snap-align: center !important;
         }
+        .mob-testimonials-grid {
+            touch-action: pan-x pan-y;
+            cursor: grab;
+        }
+        .mob-testimonials-grid.is-dragging {
+            cursor: grabbing;
+            scroll-snap-type: none !important;
+            scroll-behavior: auto !important;
+        }
         .mob-review-dots {
             margin: 14px 16px 0 !important;
+        }
+        .mob-review-dot {
+            cursor: pointer;
         }
     }
     </style>
@@ -302,7 +314,7 @@ if (file_exists(__DIR__ . '/config/config.php')) {
                 <a href="tailors.php" class="mob-drawer-link"><i class="fas fa-map-marker-alt"></i> Tailors Near You</a>
                 <a href="tailors.php?cat=men" class="mob-drawer-link"><i class="fas fa-tshirt"></i> Categories</a>
                 
-                <a href="#how-it-works" class="mob-drawer-link"><i class="fas fa-question-circle"></i> How It Works</a>
+                <a href="#mob-how-it-works" class="mob-drawer-link" onclick="scrollToMobSection(event, 'mob-how-it-works')"><i class="fas fa-question-circle"></i> How It Works</a>
                 <a href="admin/login.php" class="mob-drawer-link"><i class="fas fa-sign-in-alt"></i> Login</a>
                 <a href="admin/register.php" class="mob-drawer-link"><i class="fas fa-user-plus"></i> Register Business</a>
                 <a href="contact.php" class="mob-drawer-link"><i class="fas fa-envelope"></i> Contact Us</a>
@@ -804,10 +816,11 @@ if (file_exists(__DIR__ . '/config/config.php')) {
                 </div>
                 <?php endif; ?>
             </div>
+            <?php $mobReviewDotCount = !empty($mobTestimonials) ? count($mobTestimonials) : 3; ?>
             <div class="mob-review-dots" id="mobReviewDots">
-                <span class="mob-review-dot active"></span>
-                <span class="mob-review-dot"></span>
-                <span class="mob-review-dot"></span>
+                <?php for ($rIdx = 0; $rIdx < $mobReviewDotCount; $rIdx++): ?>
+                    <span class="mob-review-dot <?php echo $rIdx === 0 ? 'active' : ''; ?>" role="button" tabindex="0" aria-label="Show review <?php echo $rIdx + 1; ?>" onclick="goMobReviewSlide(<?php echo $rIdx; ?>)"></span>
+                <?php endfor; ?>
             </div>
         </div>
         <nav class="mob-bottom-nav">
@@ -3253,6 +3266,28 @@ if (file_exists(__DIR__ . '/config/config.php')) {
     }
 
 
+    function scrollToMobSection(e, id) {
+        if (e) e.preventDefault();
+        closeMobDrawer();
+        var el = document.getElementById(id);
+        if (!el) return;
+        var header = document.querySelector('.mob-header');
+        var headerOffset = header ? header.getBoundingClientRect().height : 56;
+        var targetTop = el.getBoundingClientRect().top + window.scrollY - headerOffset - 8;
+        requestAnimationFrame(function() {
+            window.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+        });
+    }
+    document.addEventListener('DOMContentLoaded', function() {
+        if (window.innerWidth <= 767) {
+            var hashMap = { '#how-it-works': 'mob-how-it-works', '#features': 'mob-features' };
+            var targetId = hashMap[window.location.hash];
+            if (targetId) {
+                setTimeout(function() { scrollToMobSection(null, targetId); }, 100);
+            }
+        }
+    });
+
     function slideMobFeat(direction) {
         var slider = document.getElementById('mobFeatSlider');
         if (!slider) return;
@@ -3296,26 +3331,65 @@ if (file_exists(__DIR__ . '/config/config.php')) {
                 dot.classList.toggle('active', idx === activeIdx);
             });
         }, { passive: true });
+    });
+
+    function goMobReviewSlide(index) {
+        var tSlider = document.getElementById('mobTestimonialsGrid');
+        if (!tSlider) return;
+        var cards = tSlider.querySelectorAll('.mob-review-card');
+        var card = cards[index];
+        if (!card) return;
+        var targetLeft = card.offsetLeft - tSlider.offsetLeft - Math.max(0, (tSlider.clientWidth - card.offsetWidth) / 2);
+        tSlider.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
         var tSlider = document.getElementById('mobTestimonialsGrid');
         var tDots = document.querySelectorAll('#mobReviewDots .mob-review-dot');
-        if (tSlider && tDots.length) {
-            tSlider.addEventListener('scroll', function() {
-                var cards = tSlider.querySelectorAll('.mob-review-card');
-                var scrollLeft = tSlider.scrollLeft;
-                var activeIdx = 0;
-                var minDiff = 99999;
-                cards.forEach(function(card, idx) {
-                    var diff = Math.abs(card.offsetLeft - tSlider.offsetLeft - 16 - scrollLeft);
-                    if (diff < minDiff) {
-                        minDiff = diff;
-                        activeIdx = idx;
-                    }
-                });
-                tDots.forEach(function(dot, idx) {
-                    dot.classList.toggle('active', idx === activeIdx);
-                });
-            }, { passive: true });
+        if (!tSlider) return;
+
+        function updateReviewDots() {
+            if (!tDots.length) return;
+            var cards = tSlider.querySelectorAll('.mob-review-card');
+            var sliderRect = tSlider.getBoundingClientRect();
+            var sliderCenter = sliderRect.left + sliderRect.width / 2;
+            var activeIdx = 0;
+            var minDiff = 99999;
+            cards.forEach(function(card, idx) {
+                var cardRect = card.getBoundingClientRect();
+                var cardCenter = cardRect.left + cardRect.width / 2;
+                var diff = Math.abs(cardCenter - sliderCenter);
+                if (diff < minDiff) {
+                    minDiff = diff;
+                    activeIdx = idx;
+                }
+            });
+            tDots.forEach(function(dot, idx) {
+                dot.classList.toggle('active', idx === activeIdx);
+            });
         }
+
+        tSlider.addEventListener('scroll', updateReviewDots, { passive: true });
+
+        var isDown = false;
+        var startX = 0;
+        var startScrollLeft = 0;
+        tSlider.addEventListener('mousedown', function(e) {
+            if (e.button !== 0) return;
+            isDown = true;
+            startX = e.pageX;
+            startScrollLeft = tSlider.scrollLeft;
+            tSlider.classList.add('is-dragging');
+        });
+        window.addEventListener('mousemove', function(e) {
+            if (!isDown) return;
+            tSlider.scrollLeft = startScrollLeft - (e.pageX - startX);
+        });
+        window.addEventListener('mouseup', function() {
+            if (!isDown) return;
+            isDown = false;
+            tSlider.classList.remove('is-dragging');
+        });
     });
     function loadMobileTailors() {
         if (window.innerWidth > 767) return; 

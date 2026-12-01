@@ -4188,23 +4188,83 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .final-cta-card {
+        min-height: 185px !important;
+    }
+
     .final-cta-inner {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 24px;
+        grid-template-columns: clamp(160px, 22vw, 240px) 1fr auto !important;
+        align-items: stretch !important;
+        text-align: center !important;
+        gap: 10px !important;
+        padding: 0 16px 0 0 !important;
+        min-height: 185px !important;
     }
 
     .final-cta-visual {
-        margin: 0 auto;
+        margin: 0 !important;
+        justify-content: flex-start !important;
+        align-items: flex-end !important;
+        height: 100% !important;
+    }
+
+    .final-cta-visual img {
+        height: calc(100% + 14px) !important;
+        min-height: 185px !important;
+        max-height: 215px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-top: -14px !important;
+        margin-bottom: 0 !important;
+        object-fit: contain !important;
+        object-position: bottom left !important;
+    }
+
+    .final-cta-content {
+        padding: 18px 4px !important;
+    }
+
+    .final-cta-eyebrow {
+        font-size: 10.5px !important;
+        letter-spacing: 1.2px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .final-cta-title {
+        font-size: clamp(18px, 2.3vw, 22px) !important;
+        margin-bottom: 6px !important;
+        line-height: 1.24 !important;
     }
 
     .final-cta-desc {
-        max-width: 100%;
-        margin: 0 auto;
+        font-size: 11.5px !important;
+        line-height: 1.45 !important;
+        max-width: 360px !important;
+        margin: 0 auto !important;
     }
 
     .final-cta-actions {
-        align-items: center;
+        align-items: flex-start !important;
+        padding: 18px 0 !important;
+        gap: 10px !important;
+    }
+
+    .final-cta-btns {
+        gap: 8px !important;
+        flex-wrap: nowrap !important;
+    }
+
+    .btn-cta-white,
+    .btn-cta-transparent {
+        padding: 7px 11px !important;
+        font-size: 11.5px !important;
+        white-space: nowrap !important;
+    }
+
+    .final-cta-checklist {
+        flex-direction: column !important;
+        gap: 5px !important;
+        font-size: 11.5px !important;
     }
 }
 

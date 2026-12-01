@@ -950,6 +950,23 @@ $seoOptions = [
                 font-size: 1.75rem;
             }
         }
+        @media (max-width: 767px) {
+            .ab-hero-stats {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                padding: 16px 14px;
+                gap: 14px 12px;
+            }
+            .ab-stat-item {
+                min-width: 0;
+            }
+            .ab-stat-num {
+                font-size: 1.55rem;
+            }
+            .ab-stat-label {
+                font-size: 0.78rem;
+                line-height: 1.3;
+            }
+        }
     </style>
 </head>
 <body>

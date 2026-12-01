@@ -102,11 +102,52 @@ $currentYear = date('Y');
 .footer-social-btn.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%) !important; }
 .footer-social-btn.tw { background: #000000 !important; }
 .footer-social-btn.wa { background: #25d366 !important; }
+@media (min-width: 768px) and (max-width: 991px) {
+    .footer-section {
+        padding-bottom: 16px !important;
+        margin-bottom: 0 !important;
+    }
+    .footer-section .row.g-4 {
+        --bs-gutter-x: 1rem;
+    }
+    .footer-links .link-title,
+    .footer-contact .link-title {
+        font-size: 0.95rem !important;
+        white-space: nowrap;
+    }
+    .footer-links .link-list a,
+    .footer-contact .contact-item,
+    .footer-contact .contact-item a,
+    .footer-brand .brand-description {
+        font-size: 0.84rem !important;
+        overflow-wrap: anywhere;
+    }
+    .footer-social-icons {
+        gap: 6px !important;
+    }
+    .footer-social-btn {
+        width: 28px !important;
+        height: 28px !important;
+        font-size: 12px !important;
+    }
+    .footer-section .copyright {
+        margin-bottom: 0 !important;
+    }
+    .footer-legal {
+        gap: 0.75rem 1rem !important;
+        justify-content: flex-end !important;
+        margin-top: 0 !important;
+    }
+    .footer-legal .legal-link {
+        font-size: 0.82rem !important;
+        white-space: nowrap;
+    }
+}
 </style>
 <footer id="contact" class="footer-section pt-3 pb-0 d-none d-md-block">
     <div class="container">
         <div class="row g-4">
-            <div class="col-lg-4">
+            <div class="col-md-4 col-lg-4">
                 <div class="footer-brand">
                      <a class="navbar-brand fw-bold" href="<?php echo $basePath; ?>./" style="text-decoration: none;">
                         <?php 
@@ -130,7 +171,7 @@ $currentYear = date('Y');
                     <?php endif; ?>
                 </div>
             </div>
-            <div class="col-lg-2">
+            <div class="col-md-2 col-lg-2">
                 <div class="footer-links">
                     <h5 class="link-title footer-toggle-title">
                         Quick Links
@@ -145,7 +186,7 @@ $currentYear = date('Y');
                     </ul>
                 </div>
             </div>
-            <div class="col-lg-2">
+            <div class="col-md-2 col-lg-2">
                 <div class="footer-links">
                     <h5 class="link-title footer-toggle-title">
                         Platform
@@ -160,7 +201,7 @@ $currentYear = date('Y');
                     </ul>
                 </div>
             </div>
-            <div class="col-lg-4">
+            <div class="col-md-4 col-lg-4">
                 <div class="footer-contact">
                     <h5 class="link-title footer-toggle-title">
                         Contact Info
@@ -242,17 +283,17 @@ $currentYear = date('Y');
                 </div>
             </div>
         </div>
-        <hr class="my-0 my-lg-4" style="border-color: rgba(0, 0, 0, 0.1);">
+        <hr class="my-3 my-lg-4" style="border-color: rgba(0, 0, 0, 0.1);">
         <div class="row align-items-center">
-            <div class="col-md-6">
+            <div class="col-md-5 col-lg-6">
                 <p class="copyright mb-0">
                     &copy; <?php echo $currentYear; ?> TailorPro. All rights reserved by <a href="https://codelocksolutions.com/" target="_blank" class="legal-link">Codelock Solutions</a>
                 </p>
             </div>
-            <div class="col-md-6 text-md-end">
+            <div class="col-md-7 col-lg-6 text-md-end">
                 <div class="footer-legal">
-                    <a href="<?php echo $basePath; ?>about" class="legal-link me-3">About Us</a>
-                    <a href="<?php echo $basePath; ?>privacy-policy" class="legal-link me-3">Privacy Policy</a>
+                    <a href="<?php echo $basePath; ?>about" class="legal-link">About Us</a>
+                    <a href="<?php echo $basePath; ?>privacy-policy" class="legal-link">Privacy Policy</a>
                     <a href="<?php echo $basePath; ?>terms-of-service" class="legal-link">Terms of Service</a>
                     <a href="<?php echo $basePath; ?>blog" class="legal-link">Blog</a>
                 </div>

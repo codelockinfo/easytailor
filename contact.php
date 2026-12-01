@@ -597,6 +597,40 @@ $seoOptions = [
                 justify-content: center;
             }
         }
+        @media (max-width: 767px) {
+            .cnt-hero {
+                padding: 36px 0 36px;
+            }
+            .cnt-hero h1 {
+                font-size: 30px;
+            }
+            .cnt-hero p.lead {
+                font-size: 16px;
+            }
+            .cnt-quick-cards {
+                margin-top: 20px;
+                margin-bottom: 24px;
+            }
+            .cnt-quick-cards .row.g-3 {
+                --bs-gutter-y: 12px;
+            }
+            .cnt-quick-card {
+                padding: 16px;
+                border-radius: 14px;
+                gap: 14px;
+                align-items: center;
+            }
+            .cnt-quick-icon {
+                width: 44px;
+                height: 44px;
+                min-width: 44px;
+                font-size: 18px;
+            }
+            .cnt-quick-link {
+                word-break: break-word;
+                flex-wrap: wrap;
+            }
+        }
     </style>
 </head>
 <body>

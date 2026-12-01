@@ -115,25 +115,35 @@ $seoOptions = [
             opacity: 0.9;
         }
         .stats-bar {
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 10px;
-            padding: 20px;
-            margin-top: 30px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-top: 20px;
         }
 
         .stat-item {
             text-align: center;
+            padding: 2px 6px;
+        }
+
+        .stats-bar .col-3:not(:last-child) .stat-item {
+            border-right: 1px solid rgba(255, 255, 255, 0.2);
         }
 
         .stat-number {
-            font-size: 2rem;
+            font-size: 1.65rem;
             font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: 2px;
             display: block;
         }
 
         .stat-label {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
+            line-height: 1.25;
             opacity: 0.9;
+            display: block;
         }
         .filter-section {
             background: white;
@@ -436,11 +446,14 @@ $seoOptions = [
         }
         @media (max-width: 768px) {
             .page-header h1 {
-                font-size: 24px;
+                font-size: 22px;
+                margin-bottom: 6px;
             }
 
             .page-header p {
-                font-size: 16px;
+                font-size: 14px;
+                line-height: 1.4;
+                margin-bottom: 0;
             }
 
             .filter-section {
@@ -462,10 +475,28 @@ $seoOptions = [
                 justify-content: center;
             }
             .page-header {
-                padding: 15px 0 20px;
+                padding: 14px 0 18px;
+                margin-bottom: 18px;
+            }
+            .back-to-home {
+                margin-bottom: 10px;
+                font-size: 0.88rem;
             }
             .stats-bar {
-                margin-top: 15px;
+                margin-top: 12px;
+                padding: 10px 4px;
+                border-radius: 10px;
+            }
+            .stat-item {
+                padding: 2px 3px;
+            }
+            .stat-number {
+                font-size: 1.15rem;
+                margin-bottom: 2px;
+            }
+            .stat-label {
+                font-size: 0.68rem;
+                line-height: 1.2;
             }
         }
         @media (max-width: 576px) {
@@ -544,26 +575,26 @@ $seoOptions = [
             <p>Connect with professional tailor shops in your area for all your stitching needs</p>
             
             <div class="stats-bar">
-                <div class="row">
-                    <div class="col-6 col-md-3">
+                <div class="row g-0">
+                    <div class="col-3">
                         <div class="stat-item">
                             <span class="stat-number"><?php echo $stats['active']; ?></span>
                             <span class="stat-label">Active Shops</span>
                         </div>
                     </div>
-                    <div class="col-6 col-md-3">
+                    <div class="col-3">
                         <div class="stat-item">
                             <span class="stat-number"><?php echo $stats['verified']; ?></span>
                             <span class="stat-label">Verified</span>
                         </div>
                     </div>
-                    <div class="col-6 col-md-3">
+                    <div class="col-3">
                         <div class="stat-item">
                             <span class="stat-number"><?php echo number_format($stats['avg_rating'], 1); ?></span>
                             <span class="stat-label">Avg Rating</span>
                         </div>
                     </div>
-                    <div class="col-6 col-md-3">
+                    <div class="col-3">
                         <div class="stat-item">
                             <span class="stat-number"><?php echo count($cities); ?></span>
                             <span class="stat-label">Cities</span>

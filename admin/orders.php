@@ -882,7 +882,7 @@ if (!function_exists('getCustomerAvatarDesign')) {
     border: 1px solid #f1f5f9 !important;
     background-color: #ffffff;
 }
-@media (max-width: 767.98px) {
+@media (max-width: 991.98px) {
     .orders-main-card {
         background: transparent !important;
         background-color: transparent !important;
@@ -902,6 +902,23 @@ if (!function_exists('getCustomerAvatarDesign')) {
     #paginationContainer {
         padding-left: 0 !important;
         padding-right: 0 !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+    #ordersMobileCardsList {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px !important;
+    }
+    .order-mobile-card {
+        display: flex;
+        flex-direction: column;
+    }
+    .order-mobile-card > :last-child {
+        margin-top: auto;
+    }
+    #ordersMobileCardsList > :not(.order-mobile-card) {
+        grid-column: 1 / -1;
     }
 }
 .order-mobile-card {
@@ -1429,7 +1446,7 @@ $hasActiveFilter = (!empty($cloth_type_id_filter) || !empty($status_filter) || !
 <div class="card shadow-sm border-0 mb-3 orders-main-card">
     <div class="card-body p-0">
         <?php if (!empty($orders)): ?>
-            <div class="table-responsive d-none d-md-block">
+            <div class="table-responsive d-none d-lg-block">
                 <table class="table table-hover mb-0 align-middle category-table">
                     <thead class="cat-table-head">
                         <tr>
@@ -1668,7 +1685,7 @@ $hasActiveFilter = (!empty($cloth_type_id_filter) || !empty($status_filter) || !
                     </tbody>
                 </table>
             </div>
-            <div class="d-md-none d-flex flex-column gap-3 mb-3" id="ordersMobileCardsList">
+            <div class="d-lg-none d-flex flex-column gap-3 mb-3" id="ordersMobileCardsList">
                 <?php foreach ($orders as $index => $order): 
                     $rawCustName = !empty($order['measurement_customer_name']) 
                         ? $order['measurement_customer_name'] 

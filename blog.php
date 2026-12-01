@@ -145,7 +145,7 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
         .blg-hero {
             background: var(--blg-gradient);
             color: #ffffff;
-            padding: 65px 0 80px;
+            padding: 50px 0 60px;
             position: relative;
             overflow: hidden;
         }
@@ -202,11 +202,11 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             background: rgba(255, 255, 255, 0.18);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
-            padding: 6px 18px;
+            padding: 5px 15px;
             border-radius: 50px;
-            font-size: 0.88rem;
+            font-size: 0.82rem;
             font-weight: 600;
-            margin-bottom: 1.25rem;
+            margin-bottom: 1rem;
             border: 1px solid rgba(255, 255, 255, 0.28);
             animation: blgBadgeGlow 3.5s ease-in-out infinite;
         }
@@ -218,31 +218,32 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
 
         .blg-hero h1 {
             color: #ffffff;
-            font-size: 2.85rem;
+            font-size: 2.35rem;
             font-weight: 800;
-            margin-bottom: 0.85rem;
+            margin-bottom: 0.7rem;
         }
         .blg-hero p.lead {
             color: rgba(255, 255, 255, 0.92);
-            font-size: 1.15rem;
-            max-width: 760px;
-            margin: 0 auto 2rem;
+            font-size: 1.02rem;
+            line-height: 1.6;
+            max-width: 660px;
+            margin: 0 auto 1.5rem;
         }
 
         /* Search Bar Inside Hero */
         .blg-search-box {
-            max-width: 620px;
+            max-width: 520px;
             margin: 0 auto;
             position: relative;
         }
         .blg-search-input {
             width: 100%;
-            padding: 16px 24px 16px 52px;
+            padding: 12px 42px 12px 44px;
             border-radius: 50px;
             border: 2px solid rgba(255, 255, 255, 0.35);
             background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(10px);
-            font-size: 1rem;
+            font-size: 0.94rem;
             color: #1e293b;
             box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
             transition: all 0.3s ease;
@@ -255,24 +256,26 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
         }
         .blg-search-icon {
             position: absolute;
-            left: 20px;
+            left: 17px;
             top: 50%;
             transform: translateY(-50%);
             color: var(--blg-primary);
-            font-size: 18px;
+            font-size: 15px;
             pointer-events: none;
+            z-index: 2;
         }
         .blg-search-clear {
             position: absolute;
-            right: 18px;
+            right: 15px;
             top: 50%;
             transform: translateY(-50%);
             background: transparent;
             border: none;
             color: #94a3b8;
-            font-size: 16px;
+            font-size: 15px;
             cursor: pointer;
             display: none;
+            z-index: 2;
         }
         .blg-search-clear:hover {
             color: #1e293b;
@@ -338,7 +341,7 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
 
         /* Section Container */
         .blg-section {
-            padding: 50px 0 70px;
+            padding: 36px 0 40px;
         }
 
         /* Featured Article Card */
@@ -348,7 +351,7 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             border-radius: 20px;
             overflow: hidden;
             box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
-            margin-bottom: 50px;
+            margin-bottom: 36px;
             transition: all 0.35s ease;
         }
         .blg-featured-card:hover {
@@ -394,7 +397,7 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             gap: 6px;
         }
         .blg-featured-body {
-            padding: 40px;
+            padding: 32px 34px;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -584,9 +587,9 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
         .blg-cta-banner {
             background: var(--blg-gradient);
             border-radius: 20px;
-            padding: 48px 40px;
+            padding: 36px 32px;
             color: #ffffff;
-            margin-top: 50px;
+            margin-top: 36px;
             box-shadow: 0 16px 40px rgba(79, 70, 229, 0.2);
             position: relative;
             overflow: hidden;
@@ -626,13 +629,13 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             background: var(--blg-gradient) !important;
             color: #ffffff !important;
             border: none !important;
-            padding: 12px 28px !important;
+            padding: 10px 22px !important;
             border-radius: 50px !important;
             font-weight: 700 !important;
-            font-size: 0.95rem !important;
+            font-size: 0.88rem !important;
             display: inline-flex !important;
             align-items: center !important;
-            gap: 8px !important;
+            gap: 6px !important;
             text-decoration: none !important;
             box-shadow: 0 6px 20px rgba(79, 70, 229, 0.3) !important;
             transition: all 0.25s ease !important;
@@ -663,33 +666,132 @@ $remainingArticles = !empty($articles) ? array_slice($articles, 1) : [];
             color: #ffffff !important;
             transform: translateY(-2px) !important;
         }
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-            background: #f8fafc;
-        }
 
         @media (max-width: 991px) {
             .blg-hero {
-                padding: 45px 0 55px;
+                padding: 36px 0 44px;
             }
             .blg-hero h1 {
-                font-size: 2.1rem;
+                font-size: 1.85rem;
+            }
+            .blg-hero p.lead {
+                font-size: 0.95rem;
+                margin-bottom: 1.35rem;
+            }
+            .blg-search-box {
+                max-width: 480px;
+            }
+            .blg-search-input {
+                padding: 11px 40px 11px 40px;
+                font-size: 0.9rem;
+            }
+            .blg-search-icon {
+                left: 15px;
+                font-size: 14px;
+            }
+            .blg-section {
+                padding: 28px 0 28px;
+            }
+            .blg-featured-card {
+                margin-bottom: 26px;
             }
             .blg-featured-img-wrap {
                 height: 220px;
                 min-height: 0;
             }
             .blg-featured-body {
-                padding: 28px 24px;
+                padding: 20px 22px 22px;
             }
             .blg-featured-title {
                 font-size: 1.4rem;
             }
+            .btn-blg-primary {
+                padding: 9px 20px !important;
+                font-size: 0.85rem !important;
+            }
             .blg-cta-banner {
-                padding: 32px 24px;
+                padding: 28px 20px;
+                margin-top: 28px;
                 text-align: center;
             }
             .blg-cta-banner h3 {
                 font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .blg-hero {
+                padding: 26px 0 34px;
+            }
+            .blg-hero .breadcrumb {
+                margin-bottom: 0.75rem;
+            }
+            .blg-hero .breadcrumb-item a,
+            .blg-hero .breadcrumb-item.active {
+                font-size: 0.78rem;
+            }
+            .blg-badge {
+                font-size: 0.75rem;
+                padding: 4px 12px;
+                margin-bottom: 0.75rem;
+            }
+            .blg-hero h1 {
+                font-size: 1.5rem;
+                line-height: 1.25;
+                margin-bottom: 0.5rem;
+            }
+            .blg-hero p.lead {
+                font-size: 0.85rem;
+                line-height: 1.5;
+                margin-bottom: 1.15rem;
+            }
+            .blg-search-box {
+                max-width: 100%;
+            }
+            .blg-search-input {
+                padding: 9px 36px 9px 36px;
+                font-size: 0.82rem;
+                border-width: 1.5px;
+            }
+            .blg-search-icon {
+                left: 14px;
+                font-size: 13px;
+            }
+            .blg-search-clear {
+                right: 12px;
+                font-size: 14px;
+            }
+            .blg-section {
+                padding: 20px 0 20px;
+            }
+            .blg-featured-card {
+                margin-bottom: 20px;
+                border-radius: 16px;
+            }
+            .blg-featured-body {
+                padding: 16px 18px 18px;
+            }
+            .blg-featured-title {
+                font-size: 1.25rem;
+                margin-bottom: 10px;
+            }
+            .blg-featured-excerpt {
+                font-size: 0.9rem;
+                line-height: 1.55;
+                margin-bottom: 14px;
+            }
+            .blg-meta {
+                gap: 10px 14px;
+                font-size: 0.8rem;
+                margin-bottom: 14px;
+            }
+            .btn-blg-primary {
+                padding: 8px 18px !important;
+                font-size: 0.82rem !important;
+            }
+            .blg-cta-banner {
+                padding: 24px 18px;
+                margin-top: 24px;
             }
         }
     </style>

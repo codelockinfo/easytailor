@@ -307,46 +307,78 @@ include 'includes/page-header.php';
 ?>
 <div class="row g-2 mb-3">
     <div class="col-6 col-md-3">
-        <div class="cat-stat-box h-100 d-flex align-items-center justify-content-between" style="background: #eff6ff; border: 1px solid #dbeafe;">
-            <div>
-                <span class="text-secondary text-uppercase fw-semibold" style="font-size: 0.72rem; letter-spacing: 0.5px;">TOTAL CONTACTS</span>
-                <div class="fs-4 fw-bold text-dark mt-1" id="statTotalContacts"><?php echo number_format($totalContactsCount); ?></div>
+        <div class="cat-stat-box d-flex align-items-center justify-content-between" style="background: #eff6ff; border: 1px solid #dbeafe;">
+            <div class="d-flex align-items-center gap-2 min-w-0">
+                <div class="d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; border-radius: 10px; background: #3b82f6; color: #ffffff;">
+                    <i class="fas fa-address-book" style="font-size: 0.95rem;"></i>
+                </div>
+                <div class="min-w-0">
+                    <div class="fw-bold text-dark lh-1" style="font-size: 1.35rem;" id="statTotalContacts"><?php echo number_format($totalContactsCount); ?></div>
+                    <div class="text-muted text-truncate" style="font-size: 0.72rem; margin-top: 3px;">Total Contacts</div>
+                </div>
             </div>
-            <div class="d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; border-radius: 10px; background: #dbeafe; color: #2563eb; font-size: 0.95rem;">
-                <i class="fas fa-address-book"></i>
-            </div>
-        </div>
-    </div>
-    <div class="col-6 col-md-3">
-        <div class="cat-stat-box h-100 d-flex align-items-center justify-content-between" style="background: #f0fdf4; border: 1px solid #dcfce7;">
-            <div>
-                <span class="text-secondary text-uppercase fw-semibold" style="font-size: 0.72rem; letter-spacing: 0.5px;">ACTIVE CONTACTS</span>
-                <div class="fs-4 fw-bold text-success mt-1"><?php echo number_format($activeContactsCount); ?></div>
-            </div>
-            <div class="d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; border-radius: 10px; background: #dcfce7; color: #16a34a; font-size: 0.95rem;">
-                <i class="fas fa-user-check"></i>
+            <div class="d-flex align-items-end gap-1 ms-1 flex-shrink-0" style="height: 24px; color: #60a5fa;">
+                <span style="width: 3px; height: 40%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 75%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 50%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 100%; background: currentColor; border-radius: 2px;"></span>
             </div>
         </div>
     </div>
     <div class="col-6 col-md-3">
-        <div class="cat-stat-box h-100 d-flex align-items-center justify-content-between" style="background: #fffbeb; border: 1px solid #fef3c7;">
-            <div>
-                <span class="text-secondary text-uppercase fw-semibold" style="font-size: 0.72rem; letter-spacing: 0.5px;">SUPPLIERS & VENDORS</span>
-                <div class="fs-4 fw-bold text-warning mt-1"><?php echo number_format($supplierCount); ?></div>
+        <div class="cat-stat-box d-flex align-items-center justify-content-between" style="background: #f0fdf4; border: 1px solid #dcfce7;">
+            <div class="d-flex align-items-center gap-2 min-w-0">
+                <div class="d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; border-radius: 10px; background: #22c55e; color: #ffffff;">
+                    <i class="fas fa-user-check" style="font-size: 0.95rem;"></i>
+                </div>
+                <div class="min-w-0">
+                    <div class="fw-bold text-dark lh-1" style="font-size: 1.35rem;"><?php echo number_format($activeContactsCount); ?></div>
+                    <div class="text-muted text-truncate" style="font-size: 0.72rem; margin-top: 3px;">Active Contacts</div>
+                </div>
             </div>
-            <div class="d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; border-radius: 10px; background: #fef3c7; color: #d97706; font-size: 0.95rem;">
-                <i class="fas fa-truck"></i>
+            <div class="d-flex align-items-end gap-1 ms-1 flex-shrink-0" style="height: 24px; color: #4ade80;">
+                <span style="width: 3px; height: 35%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 60%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 45%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 95%; background: currentColor; border-radius: 2px;"></span>
             </div>
         </div>
     </div>
     <div class="col-6 col-md-3">
-        <div class="cat-stat-box h-100 d-flex align-items-center justify-content-between" style="background: #faf5ff; border: 1px solid #ede9fe;">
-            <div>
-                <span class="text-secondary text-uppercase fw-semibold" style="font-size: 0.72rem; letter-spacing: 0.5px;">CATEGORIES</span>
-                <div class="fs-4 fw-bold text-primary mt-1"><?php echo number_format($categoriesCount); ?></div>
+        <div class="cat-stat-box d-flex align-items-center justify-content-between" style="background: #fffbeb; border: 1px solid #fef3c7;">
+            <div class="d-flex align-items-center gap-2 min-w-0">
+                <div class="d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; border-radius: 10px; background: #f59e0b; color: #ffffff;">
+                    <i class="fas fa-truck" style="font-size: 0.95rem;"></i>
+                </div>
+                <div class="min-w-0">
+                    <div class="fw-bold text-dark lh-1" style="font-size: 1.35rem;"><?php echo number_format($supplierCount); ?></div>
+                    <div class="text-muted text-truncate" style="font-size: 0.72rem; margin-top: 3px;">Suppliers &amp; Vendors</div>
+                </div>
             </div>
-            <div class="d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; border-radius: 10px; background: #ede9fe; color: #9333ea; font-size: 0.95rem;">
-                <i class="fas fa-tags"></i>
+            <div class="d-flex align-items-end gap-1 ms-1 flex-shrink-0" style="height: 24px; color: #fbbf24;">
+                <span style="width: 3px; height: 45%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 70%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 55%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 100%; background: currentColor; border-radius: 2px;"></span>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-md-3">
+        <div class="cat-stat-box d-flex align-items-center justify-content-between" style="background: #faf5ff; border: 1px solid #ede9fe;">
+            <div class="d-flex align-items-center gap-2 min-w-0">
+                <div class="d-flex align-items-center justify-content-center flex-shrink-0" style="width: 38px; height: 38px; border-radius: 10px; background: #a855f7; color: #ffffff;">
+                    <i class="fas fa-tags" style="font-size: 0.95rem;"></i>
+                </div>
+                <div class="min-w-0">
+                    <div class="fw-bold text-dark lh-1" style="font-size: 1.35rem;"><?php echo number_format($categoriesCount); ?></div>
+                    <div class="text-muted text-truncate" style="font-size: 0.72rem; margin-top: 3px;">Categories</div>
+                </div>
+            </div>
+            <div class="d-flex align-items-end gap-1 ms-1 flex-shrink-0" style="height: 24px; color: #c084fc;">
+                <span style="width: 3px; height: 30%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 55%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 40%; background: currentColor; border-radius: 2px;"></span>
+                <span style="width: 3px; height: 90%; background: currentColor; border-radius: 2px;"></span>
             </div>
         </div>
     </div>

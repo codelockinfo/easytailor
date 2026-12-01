@@ -41,7 +41,7 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
     justify-content: center !important;
     gap: 12px !important;
     text-align: center !important;
-    padding: 10px 0px !important;
+    padding: 10px 38px !important;
     position: relative !important;
 }
 .announcement-bar .announcement-text {

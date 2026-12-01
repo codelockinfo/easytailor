@@ -160,7 +160,7 @@ $seoOptions = [
         .ab-hero {
             background: var(--ab-gradient);
             color: #ffffff;
-            padding: 65px 0 80px;
+            padding: 40px 0 60px;
             position: relative;
             overflow: hidden;
         }
@@ -224,11 +224,11 @@ $seoOptions = [
             background: rgba(255, 255, 255, 0.18);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
-            padding: 6px 18px;
+            padding: 5px 15px;
             border-radius: 50px;
-            font-size: 0.88rem;
+            font-size: 0.82rem;
             font-weight: 600;
-            margin-bottom: 1.25rem;
+            margin-bottom: 1rem;
             border: 1px solid rgba(255, 255, 255, 0.28);
             animation: abBadgeGlow 3.5s ease-in-out infinite;
         }
@@ -244,16 +244,17 @@ $seoOptions = [
 
         .ab-hero h1 {
             color: #ffffff;
-            font-size: 2.85rem;
+            font-size: 2.35rem;
             font-weight: 800;
             line-height: 1.2;
-            margin-bottom: 1rem;
+            margin-bottom: 0.75rem;
         }
         .ab-hero p.lead {
             color: rgba(255, 255, 255, 0.92);
-            font-size: 1.15rem;
-            max-width: 820px;
-            margin-bottom: 2rem;
+            font-size: 1.02rem;
+            line-height: 1.6;
+            max-width: 780px;
+            margin-bottom: 1.5rem;
         }
 
         /* Stats Strip Inside Hero */
@@ -262,12 +263,12 @@ $seoOptions = [
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             border: 1px solid rgba(255, 255, 255, 0.28);
-            border-radius: 18px;
-            padding: 22px 26px;
+            border-radius: 16px;
+            padding: 18px 22px;
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 20px;
-            margin-top: 25px;
+            gap: 16px;
+            margin-top: 20px;
             box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
         }
         .ab-stat-item {
@@ -279,7 +280,7 @@ $seoOptions = [
             border-right: none;
         }
         .ab-stat-num {
-            font-size: 2.3rem;
+            font-size: 2rem;
             font-weight: 800;
             color: #ffffff;
             display: inline-block;
@@ -919,10 +920,14 @@ $seoOptions = [
 
         @media (max-width: 991px) {
             .ab-hero {
-                padding: 45px 0 55px;
+                padding: 24px 0 40px;
             }
             .ab-hero h1 {
-                font-size: 2rem;
+                font-size: 1.85rem;
+            }
+            .ab-hero p.lead {
+                font-size: 0.95rem;
+                margin-bottom: 1.35rem;
             }
             .ab-hero-stats {
                 grid-template-columns: repeat(2, 1fr);
@@ -951,20 +956,50 @@ $seoOptions = [
             }
         }
         @media (max-width: 767px) {
+            .ab-hero {
+                padding: 14px 0 24px;
+            }
+            .ab-hero .breadcrumb {
+                margin-bottom: 0.65rem;
+            }
+            .ab-hero .breadcrumb-item a,
+            .ab-hero .breadcrumb-item.active {
+                font-size: 0.78rem;
+            }
+            .ab-badge {
+                font-size: 0.73rem;
+                padding: 4px 12px;
+                margin-bottom: 0.75rem;
+                gap: 6px;
+            }
+            .ab-hero h1 {
+                font-size: 1.45rem;
+                line-height: 1.25;
+                margin-bottom: 0.55rem;
+            }
+            .ab-hero p.lead {
+                font-size: 0.86rem;
+                line-height: 1.5;
+                margin-bottom: 1.1rem;
+            }
             .ab-hero-stats {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
-                padding: 16px 14px;
-                gap: 14px 12px;
+                padding: 12px 12px;
+                gap: 10px 10px;
+                margin-top: 14px;
+                border-radius: 14px;
             }
             .ab-stat-item {
                 min-width: 0;
+                padding-bottom: 8px;
             }
             .ab-stat-num {
-                font-size: 1.55rem;
+                font-size: 1.3rem;
             }
             .ab-stat-label {
-                font-size: 0.78rem;
-                line-height: 1.3;
+                font-size: 0.72rem;
+                line-height: 1.25;
+                margin-top: 3px;
             }
         }
     </style>

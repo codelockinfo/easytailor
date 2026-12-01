@@ -4481,11 +4481,13 @@ section:last-of-type+.footer-section {
 }
 .mob-nav-icon {
     font-size: 20px;
+    line-height: 1.2;
     color: #aaa;
     transition: color 0.2s;
 }
 .mob-nav-label {
     font-size: 10px;
+    line-height: 1.2;
     color: #aaa;
     font-weight: 500;
     transition: color 0.2s;
@@ -4495,22 +4497,27 @@ section:last-of-type+.footer-section {
     color: #5b3aee;
 }
 .mob-nav-register {
-    width: 52px;
-    height: 52px;
+    width: 44px;
+    height: 44px;
     background: linear-gradient(135deg, #5b3aee, #7c4dff);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: -20px;
-    box-shadow: 0 4px 16px rgba(91,58,238,0.45);
+    margin: 0 6px;
+    box-shadow: 0 4px 12px rgba(91,58,238,0.35);
     cursor: pointer;
     text-decoration: none;
     flex-shrink: 0;
+    line-height: 1;
 }
 .mob-nav-register i {
     color: white;
-    font-size: 22px;
+    font-size: 19px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .mob-quick-icon.orange { background: #fff7ed; color: #ea7c0a; }
 

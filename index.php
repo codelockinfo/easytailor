@@ -853,7 +853,7 @@ if (file_exists(__DIR__ . '/config/config.php')) {
         <div class="container position-relative">
             <div class="row align-items-center">
                 <!-- Left Column: Content placed directly on top of the background image -->
-                <div class="col-lg-6 col-md-8 hero-content-col">
+                <div class="col-lg-6 col-md-6 hero-content-col">
                     <div class="hero-content">
                         <div class="hero-pill-badge">
                             <span class="hero-pill-dot"></span>
@@ -902,7 +902,7 @@ if (file_exists(__DIR__ . '/config/config.php')) {
                     </div>
                 </div>
                 <!-- Right Column: Space reserved for background 3D graphics -->
-                <div class="col-lg-6 col-md-4 d-none d-md-block"></div>
+                <div class="col-lg-6 col-md-6 d-none d-md-block"></div>
             </div>
         </div>
     </section>
@@ -2218,8 +2218,12 @@ if (file_exists(__DIR__ . '/config/config.php')) {
                     tabs.forEach((tab, i) => {
                         if (i === currentIndex) {
                             tab.classList.add('active');
-                            if (window.innerWidth <= 991) {
-                                tab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+                            if (window.innerWidth <= 991 && tab.parentElement) {
+                                const tabsList = tab.parentElement;
+                                if (tabsList.scrollWidth > tabsList.clientWidth) {
+                                    const targetLeft = tab.offsetLeft - (tabsList.clientWidth - tab.offsetWidth) / 2;
+                                    tabsList.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+                                }
                             }
                         } else {
                             tab.classList.remove('active');

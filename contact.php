@@ -143,7 +143,7 @@ $seoOptions = [
         .cnt-hero {
             background: var(--cnt-gradient);
             color: #ffffff;
-            padding: 60px 0 75px;
+            padding: 44px 0 92px;
             position: relative;
             overflow: hidden;
         }
@@ -224,7 +224,7 @@ $seoOptions = [
             color: rgba(255, 255, 255, 0.92);
             font-size: 1.15rem;
             max-width: 760px;
-            margin-bottom: 1.75rem;
+            margin: 0 auto 1.75rem;
         }
 
         .cnt-meta-tags {
@@ -246,10 +246,10 @@ $seoOptions = [
 
         /* Top 3 Quick Action Cards */
         .cnt-quick-cards {
-            margin-top: -35px;
+            margin-top: -62px;
             position: relative;
             z-index: 10;
-            margin-bottom: 45px;
+            margin-bottom: 40px;
         }
         .cnt-quick-card {
             background: #ffffff;
@@ -272,6 +272,8 @@ $seoOptions = [
             width: 50px;
             height: 50px;
             min-width: 50px;
+            min-height: 50px;
+            flex-shrink: 0;
             border-radius: 12px;
             display: flex;
             align-items: center;
@@ -284,6 +286,12 @@ $seoOptions = [
         .cnt-quick-card:hover .cnt-quick-icon {
             transform: scale(1.1) rotate(5deg);
         }
+        .cnt-quick-card > div:last-child {
+            min-width: 0;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
         .cnt-quick-card h4 {
             font-size: 1.05rem;
             font-weight: 700;
@@ -292,7 +300,7 @@ $seoOptions = [
         }
         .cnt-quick-card p {
             font-size: 0.88rem;
-            margin-bottom: 6px;
+            margin-bottom: 8px;
             color: #64748b;
         }
         .cnt-quick-link {
@@ -303,6 +311,10 @@ $seoOptions = [
             display: inline-flex;
             align-items: center;
             gap: 6px;
+            margin-top: auto;
+            max-width: 100%;
+            overflow-wrap: anywhere;
+            word-break: break-word;
             transition: all 0.2s ease;
         }
         .cnt-quick-link:hover {
@@ -577,13 +589,45 @@ $seoOptions = [
 
         @media (max-width: 991px) {
             .cnt-hero {
-                padding: 40px 0 50px;
+                padding: 28px 0 88px;
             }
             .cnt-hero h1 {
                 font-size: 2rem;
             }
             .cnt-quick-cards {
-                margin-top: -20px;
+                margin-top: -68px;
+                margin-bottom: 32px;
+            }
+            .cnt-quick-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 18px 14px;
+                gap: 10px;
+            }
+            .cnt-quick-card > div:last-child {
+                width: 100%;
+                align-items: center;
+            }
+            .cnt-quick-icon {
+                width: 44px;
+                height: 44px;
+                min-width: 44px;
+                min-height: 44px;
+                flex-shrink: 0;
+                font-size: 18px;
+            }
+            .cnt-quick-card h4 {
+                font-size: 0.98rem;
+            }
+            .cnt-quick-card p {
+                font-size: 0.82rem;
+                margin-bottom: 8px;
+            }
+            .cnt-quick-link {
+                font-size: 0.82rem;
+                justify-content: center;
+                flex-wrap: wrap;
             }
             .cnt-form-card, .cnt-info-card {
                 padding: 26px 20px;
@@ -599,7 +643,13 @@ $seoOptions = [
         }
         @media (max-width: 767px) {
             .cnt-hero {
-                padding: 36px 0 36px;
+                padding: 14px 0 28px;
+            }
+            .cnt-hero .breadcrumb {
+                margin-bottom: 0.75rem;
+            }
+            .cnt-badge {
+                margin-bottom: 0.85rem;
             }
             .cnt-hero h1 {
                 font-size: 30px;
@@ -615,18 +665,27 @@ $seoOptions = [
                 --bs-gutter-y: 12px;
             }
             .cnt-quick-card {
+                flex-direction: row;
+                text-align: left;
                 padding: 16px;
                 border-radius: 14px;
                 gap: 14px;
                 align-items: center;
             }
+            .cnt-quick-card > div:last-child {
+                align-items: flex-start;
+            }
             .cnt-quick-icon {
                 width: 44px;
                 height: 44px;
                 min-width: 44px;
+                min-height: 44px;
+                flex-shrink: 0;
                 font-size: 18px;
             }
             .cnt-quick-link {
+                font-size: 0.9rem;
+                justify-content: flex-start;
                 word-break: break-word;
                 flex-wrap: wrap;
             }
@@ -645,9 +704,9 @@ $seoOptions = [
     <header class="cnt-hero">
         <div class="container">
             <div class="row align-items-center">
-                <div class="col-lg-10 mx-auto text-center text-lg-start">
+                <div class="col-lg-10 mx-auto text-center">
                     <nav aria-label="breadcrumb">
-                        <ol class="breadcrumb justify-content-center justify-content-lg-start">
+                        <ol class="breadcrumb justify-content-center">
                             <li class="breadcrumb-item"><a href="./"><i class="fas fa-home me-1"></i>Home</a></li>
                             <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
                         </ol>
@@ -662,7 +721,7 @@ $seoOptions = [
                         Have questions about <strong><?php echo htmlspecialchars($brandName); ?></strong>, want a personalized live demo for your tailor shop, or need custom onboarding help? We're here to assist you every step of the way.
                     </p>
 
-                    <div class="cnt-meta-tags justify-content-center justify-content-lg-start">
+                    <div class="cnt-meta-tags justify-content-center">
                         <span class="cnt-meta-pill">
                             <i class="fas fa-bolt"></i> Average Response: Under 2 Hours
                         </span>

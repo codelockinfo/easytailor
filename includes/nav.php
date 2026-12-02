@@ -347,7 +347,7 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
             <?php 
             $webLogo = get_site_logo('website', $basePath);
             if (!empty($webLogo)): ?>
-                <img src="<?php echo htmlspecialchars($webLogo); ?>" alt="Tailor Pro" style="max-height: 34px; width: auto;">
+                <img src="<?php echo htmlspecialchars($webLogo); ?>" alt="Tailor Pro" style="height: 44px; max-height: 44px; width: auto; object-fit: contain;">
             <?php else: ?>
                 <i class="fas fa-cut me-1" style="color:#6366f1;"></i> Tai<span style="color:#6366f1;">lor</span>
             <?php endif; ?>
@@ -390,7 +390,7 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
                 <?php 
                 $webLogo = get_site_logo('website', $basePath);
                 if (!empty($webLogo)): ?>
-                    <img src="<?php echo htmlspecialchars($webLogo); ?>" alt="Tailor Pro" style="max-height: 38px; width: auto;">
+                    <img src="<?php echo htmlspecialchars($webLogo); ?>" alt="Tailor Pro" style="height: 56px; max-height: 56px; width: auto; object-fit: contain;">
                 <?php else: ?>
                     <span class="desktop-nav-brand"><i class="fas fa-cut me-1" style="color:#6366f1;"></i> Tai<span style="color:#6366f1;">lor</span></span>
                 <?php endif; ?>

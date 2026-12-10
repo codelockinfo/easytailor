@@ -3550,7 +3550,6 @@ section:last-of-type+.footer-section {
 .mob-header-left {
     display: flex;
     align-items: center;
-    gap: 10px;
 }
 .mob-hamburger {
     background: none;

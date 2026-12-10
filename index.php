@@ -328,7 +328,8 @@ if (file_exists(__DIR__ . '/config/config.php')) {
                     <i class="fas fa-bars"></i>
                 </button>
                 <a href="./" style="text-decoration:none;">
-                    <img src="uploads/logos/main-logo.png" alt="Tailor" class="mob-logo"
+                    <?php $mobileWebLogo = get_site_logo('website'); ?>
+                    <img src="<?php echo htmlspecialchars($mobileWebLogo); ?>" alt="Tailor Pro" class="mob-logo"
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
                     <span class="mob-logo-text" style="display:none;"><i class="fas fa-cut" style="font-size:18px;"></i> Tai<span>lo</span>r</span>
                 </a>

@@ -160,7 +160,7 @@ $seoOptions = [
         .ab-hero {
             background: var(--ab-gradient);
             color: #ffffff;
-            padding: 40px 0 60px;
+            padding: 40px 0 ;
             position: relative;
             overflow: hidden;
         }
@@ -299,7 +299,7 @@ $seoOptions = [
 
         /* Section Styling */
         .ab-section {
-            padding: 70px 0;
+            padding: 40px 0;
             position: relative;
         }
         .ab-section-white {
@@ -312,7 +312,7 @@ $seoOptions = [
         .ab-section-header {
             text-align: center;
             max-width: 720px;
-            margin: 0 auto 50px;
+            margin: 0 auto 30px;
         }
         .ab-section-tag {
             color: var(--ab-primary);
@@ -344,7 +344,7 @@ $seoOptions = [
             background: #ffffff;
             border: 1px solid var(--ab-card-border);
             border-radius: var(--ab-radius);
-            padding: 40px;
+            padding: 20px;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
             height: 100%;
         }
@@ -631,7 +631,6 @@ $seoOptions = [
 
         /* --- Final Call To Action (#final-cta from Home Page) --- */
         .final-cta-section {
-            padding: 35px 0 0 0 !important;
             background: #ffffff !important;
             width: 100% !important;
             overflow: visible !important;

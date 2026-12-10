@@ -10,7 +10,6 @@ body.home-page .container-xxl {
     padding-left: 40px !important;
     padding-right: 40px !important;
 }
-
 @media (max-width: 768px) {
     .container,
     .container-fluid,
@@ -24,8 +23,6 @@ body.home-page .container-xxl {
         padding-right: 16px !important;
     }
 }
-
-
 :root {
     --d-primary: #4f46e5;
     --d-primary-hover: #4338ca;
@@ -43,14 +40,12 @@ body.home-page .container-xxl {
     --d-shadow-hover: 0 12px 30px rgba(79, 70, 229, 0.12);
     --d-radius: 16px;
 }
-
 html {
     scroll-padding-top: 80px;
 }
 section[id] {
     scroll-margin-top: 80px;
 }
-
 body.home-page {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
     color: #334155;
@@ -77,10 +72,9 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .desktop-section-header {
     text-align: center;
     max-width: 720px;
-    margin: 0 auto 3rem auto;
+    margin: 0 auto 1rem auto;
     padding: 0 15px;
 }
-
 .desktop-eyebrow {
     display: inline-flex;
     align-items: center;
@@ -92,11 +86,9 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: #6366f1;
     margin-bottom: 0.6rem;
 }
-
 .desktop-eyebrow i {
     font-size: 11px;
 }
-
 .desktop-section-title {
     font-size: 42px;
     font-weight: 800;
@@ -105,14 +97,12 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     line-height: 1.25;
     letter-spacing: -0.5px;
 }
-
 .desktop-section-subtitle {
     font-size: 15px;
     color: var(--d-muted);
     line-height: 1.6;
     margin-bottom: 0;
 }
-
 .announcement-bar {
     background: var(--d-gradient-announcement) !important;
     color: #ffffff !important;
@@ -126,7 +116,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     z-index: 1060 !important;
     display: block !important;
 }
-
 .announcement-bar .announcement-content {
     display: flex;
     align-items: center;
@@ -134,7 +123,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     gap: 12px;
     text-align: center;
 }
-
 .announcement-badge-pill {
     background: rgba(255, 255, 255, 0.2);
     color: #fef08a;
@@ -146,11 +134,9 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     text-transform: uppercase;
     display: inline-block;
 }
-
 .announcement-bar .announcement-text {
     font-weight: 600;
 }
-
 .announcement-bar .announcement-close {
     color: rgba(255, 255, 255, 0.8) !important;
     background: transparent !important;
@@ -161,11 +147,9 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transition: color 0.2s;
     margin-left: auto;
 }
-
 .announcement-bar .announcement-close:hover {
     color: #ffffff !important;
 }
-
 .site-header-sticky {
     position: -webkit-sticky !important;
     position: sticky !important;
@@ -180,12 +164,10 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .site-header-sticky.is-scrolled {
     box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08) !important;
 }
-
 .site-header-sticky .navbar,
 #mainSiteNavbar {
     padding: 0 !important;
 }
-
 .navbar.sticky-top,
 .navbar.fixed-top,
 .navbar {
@@ -200,7 +182,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     display: block !important;
     width: 100% !important;
 }
-
 .desktop-nav-brand {
     display: flex;
     align-items: center;
@@ -210,13 +191,11 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     letter-spacing: -0.5px;
     text-decoration: none;
 }
-
 .desktop-nav-brand i {
     color: var(--d-primary);
     font-size: 20px;
     margin-right: 6px;
 }
-
 .navbar-nav .nav-link {
     font-size: 14.5px !important;
     font-weight: 500 !important;
@@ -224,12 +203,10 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     padding: 8px 16px !important;
     transition: all 0.2s ease !important;
 }
-
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
     color: var(--d-primary) !important;
 }
-
 .desktop-btn-login,
 .login-header-btn {
     display: inline-flex;
@@ -245,7 +222,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     text-decoration: none !important;
     transition: all 0.2s ease !important;
 }
-
 .desktop-btn-login:hover,
 .login-header-btn:hover {
     background: #ede9fe !important;
@@ -253,7 +229,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: var(--d-primary-hover) !important;
     transform: translateY(-1px);
 }
-
 .desktop-btn-register,
 .register-header-btn {
     display: inline-flex;
@@ -270,7 +245,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     box-shadow: 0 4px 14px rgba(79, 70, 229, 0.35) !important;
     transition: all 0.2s ease !important;
 }
-
 .desktop-btn-register:hover,
 .register-header-btn:hover {
     background: var(--d-primary-hover) !important;
@@ -279,7 +253,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform: translateY(-1px);
     color: #ffffff !important;
 }
-
 .site-drawer-overlay {
     position: fixed;
     top: 0;
@@ -291,7 +264,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     z-index: 1080;
     display: none;
 }
-
 .site-drawer {
     position: fixed;
     top: 0;
@@ -305,11 +277,9 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     display: flex;
     flex-direction: column;
 }
-
 .site-drawer.open {
     right: 0;
 }
-
 .site-drawer-header {
     padding: 20px;
     border-bottom: 1px solid #f1f5f9;
@@ -317,7 +287,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     align-items: center;
     justify-content: space-between;
 }
-
 .site-drawer-close {
     background: transparent;
     border: none;
@@ -326,7 +295,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     cursor: pointer;
     padding: 4px 8px;
 }
-
 .site-drawer-links {
     padding: 20px;
     display: flex;
@@ -334,7 +302,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     gap: 14px;
     overflow-y: auto;
 }
-
 .site-drawer-link {
     font-size: 15px;
     font-weight: 600;
@@ -347,18 +314,15 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     border-radius: 8px;
     transition: all 0.2s;
 }
-
 .site-drawer-link:hover {
     background: #f5f3ff;
     color: var(--d-primary);
 }
-
 .site-drawer-link i {
     width: 20px;
     color: var(--d-primary);
     font-size: 16px;
 }
-
 .site-drawer-actions {
     margin-top: auto;
     padding: 20px;
@@ -367,7 +331,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     flex-direction: column;
     gap: 10px;
 }
-
 .hero-section {
     position: relative;
     width: 100%;
@@ -380,7 +343,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     align-items: center;
     overflow: hidden;
 }
-
 .hero-dot-grid {
     position: absolute;
     width: 140px;
@@ -391,17 +353,14 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     pointer-events: none;
     z-index: 1;
 }
-
 .hero-dot-grid-top {
     top: 50px;
     left: 20px;
 }
-
 .hero-dot-grid-mid {
     bottom: 90px;
     left: 20px;
 }
-
 .hero-ambient-shape {
     position: absolute;
     bottom: -60px;
@@ -414,7 +373,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     pointer-events: none;
     z-index: 1;
 }
-
 .hero-pill-badge {
     display: inline-flex;
     align-items: center;
@@ -430,7 +388,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: #4f46e5;
     margin-bottom: 1.2rem;
 }
-
 .hero-pill-dot {
     width: 6px;
     height: 6px;
@@ -438,7 +395,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     background: #4f46e5;
     display: inline-block;
 }
-
 .hero-section .hero-title {
     font-size: 50px !important;
     font-weight: 800 !important;
@@ -447,17 +403,14 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     letter-spacing: -0.5px !important;
     margin-bottom: 0.65rem !important;
 }
-
 .hero-title-serif {
     font-family: 'Playfair Display', Georgia, serif;
     font-weight: 700;
     letter-spacing: -0.5px;
 }
-
 .hero-section .hero-highlight {
     color: #4f46e5 !important;
 }
-
 .hero-section .hero-subtitle {
     font-size: 19px !important;
     font-weight: 600 !important;
@@ -465,7 +418,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin-bottom: 0.9rem !important;
     letter-spacing: -0.2px;
 }
-
 .hero-section .hero-description {
     font-size: 14.5px !important;
     color: #64748b !important;
@@ -473,7 +425,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     max-width: 490px;
     margin-bottom: 2rem !important;
 }
-
 .hero-buttons-wrap {
     display: flex;
     align-items: center;
@@ -481,7 +432,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin-bottom: 2.2rem;
     flex-wrap: wrap;
 }
-
 .btn-hero-primary {
     display: inline-flex;
     align-items: center;
@@ -497,14 +447,12 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transition: all 0.25s ease;
     border: 1px solid #4f46e5;
 }
-
 .btn-hero-primary:hover {
     background: #4338ca;
     color: #ffffff !important;
     transform: translateY(-2px);
     box-shadow: 0 12px 28px rgba(79, 70, 229, 0.45);
 }
-
 .btn-hero-outline {
     display: inline-flex;
     align-items: center;
@@ -520,14 +468,12 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transition: all 0.25s ease;
     box-shadow: 0 2px 8px rgba(79, 70, 229, 0.04);
 }
-
 .btn-hero-outline:hover {
     background: #f5f3ff;
     border-color: #a5b4fc;
     color: #4338ca !important;
     transform: translateY(-2px);
 }
-
 .hero-stats-row {
     display: flex;
     align-items: center;
@@ -536,13 +482,11 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     border-top: 1px solid rgba(203, 213, 225, 0.6);
     flex-wrap: wrap;
 }
-
 .hero-stat-card {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-
 .hero-stat-icon {
     width: 38px;
     height: 38px;
@@ -555,7 +499,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     font-size: 14px;
     flex-shrink: 0;
 }
-
 .hero-stat-num {
     font-size: 20px;
     font-weight: 800;
@@ -565,14 +508,12 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     font-variant-numeric: tabular-nums;
     display: inline-block;
 }
-
 .hero-stat-label {
     font-size: 12px;
     color: #64748b;
     font-weight: 500;
     white-space: nowrap;
 }
-
 .hero-arrow-pointer {
     position: absolute;
     right: -20px;
@@ -582,7 +523,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     pointer-events: none;
     opacity: 0.9;
 }
-
 .hero-image-wrap {
     position: relative;
     width: 100%;
@@ -590,7 +530,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin: 0 auto;
     z-index: 3;
 }
-
 .hero-3d-mockup {
     width: 100%;
     height: auto;
@@ -599,11 +538,9 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     filter: drop-shadow(0 20px 35px rgba(79, 70, 229, 0.12));
     transition: transform 0.4s ease;
 }
-
 .hero-3d-mockup:hover {
     transform: translateY(-3px) scale(1.01);
 }
-
 .hero-bottom-curve {
     position: absolute;
     bottom: 0;
@@ -614,13 +551,11 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     z-index: 2;
     pointer-events: none;
 }
-
 .hero-bottom-curve svg {
     display: block;
     width: 100%;
     height: 38px;
 }
-
 .about-section {
     position: relative;
     width: 100%;
@@ -629,7 +564,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     padding: 65px 0 95px 0 !important;
     overflow: hidden;
 }
-
 .about-pills-wrap {
     display: flex;
     flex-wrap: wrap;
@@ -637,7 +571,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     gap: 12px;
     margin-top: 1.8rem;
 }
-
 .about-pill {
     display: inline-flex;
     align-items: center;
@@ -652,20 +585,16 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     box-shadow: 0 4px 12px rgba(79, 70, 229, 0.05);
     transition: all 0.2s ease;
 }
-
 .about-pill:hover {
     background: #ede9fe;
     border-color: #c4b5fd;
     transform: translateY(-2px);
     box-shadow: 0 6px 16px rgba(79, 70, 229, 0.1);
 }
-
 .about-pill i {
     color: var(--d-primary);
     font-size: 14px;
 }
-
-
 .about-scissor-decoration {
     position: absolute;
     right: 0;
@@ -678,14 +607,12 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     user-select: none;
     transition: transform 0.3s ease;
 }
-
 @media (max-width: 1400px) {
     .about-scissor-decoration {
         width: 260px;
         height: 245px;
     }
 }
-
 @media (max-width: 1200px) {
     .about-scissor-decoration {
         width: 230px;
@@ -693,20 +620,17 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         opacity: 0.92;
     }
 }
-
 @media (max-width: 991px) {
     .about-scissor-decoration {
         display: none !important;
     }
 }
-
 .about-scissor-svg {
     width: 100%;
     height: 100%;
     overflow: visible;
     filter: drop-shadow(0 10px 22px rgba(79, 70, 229, 0.14));
 }
-
 .about-scissor-trail {
     stroke: #6366f1;
     stroke-width: 3.2;
@@ -715,18 +639,15 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     fill: none;
     animation: scissorDotFlow 1.3s linear infinite;
 }
-
 @keyframes scissorDotFlow {
     to {
         stroke-dashoffset: -26;
     }
 }
-
 .about-scissor-motion {
     animation: scissorCutBob 1.4s ease-in-out infinite;
     transform-origin: 0 0;
 }
-
 @keyframes scissorCutBob {
     0%, 100% {
         transform: translate(0, 0);
@@ -743,12 +664,10 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform-origin: 0px 0px;
     animation: scissorSnipTop 1.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
-
 .about-blade-bottom {
     transform-origin: 0px 0px;
     animation: scissorSnipBottom 1.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
-
 @keyframes scissorSnipTop {
     0%, 100% {
         transform: rotate(-13deg);
@@ -757,7 +676,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         transform: rotate(2deg);
     }
 }
-
 @keyframes scissorSnipBottom {
     0%, 100% {
         transform: rotate(13deg);
@@ -766,12 +684,10 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         transform: rotate(-2deg);
     }
 }
-
 .about-cut-sparkle {
     animation: scissorSparkle 1.4s ease-in-out infinite;
     transform-origin: 220px 48px;
 }
-
 @keyframes scissorSparkle {
     0%, 100% {
         transform: scale(0.6);
@@ -782,7 +698,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         opacity: 1;
     }
 }
-
 .about-scissor-decoration:hover .about-scissor-motion {
     animation-duration: 0.7s;
 }
@@ -796,7 +711,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     animation-duration: 0.7s;
     stroke: #4f46e5;
 }
-
 .about-bottom-wave {
     position: absolute;
     bottom: 0;
@@ -807,25 +721,21 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     z-index: 2;
     pointer-events: none;
 }
-
 .about-bottom-wave svg {
     position: relative;
     display: block;
     width: 100%;
     height: 65px;
 }
-
 .features-section {
-    padding: 85px 0 30px 0 !important;
+    padding: 35px 0 30px 0 !important;
     background: #fff !important;
 }
-
 .features-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
 }
-
 .desktop-feature-card {
     position: relative;
     background: #ffffff;
@@ -840,14 +750,11 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     overflow: hidden !important;
     cursor: pointer;
 }
-
 .desktop-feature-card.is-hovered {
     transform: translateY(-6px);
     box-shadow: 0 18px 36px rgba(79, 70, 229, 0.22);
     border-color: #818cf8;
 }
-
-/* Directional Sliding Background Overlay - COVERS ENTIRE CARD (AKHA CARD) */
 .desktop-feature-card > .desktop-feature-hover-bg {
     position: absolute !important;
     inset: 0 !important;
@@ -865,21 +772,14 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     visibility: hidden;
     will-change: transform, opacity;
 }
-
 .desktop-feature-card.is-hovered > .desktop-feature-hover-bg {
     opacity: 1;
     visibility: visible;
 }
-
-/* Only content elements sit on layer 2 (so overlay is never made relative) */
 .desktop-feature-card > *:not(.desktop-feature-hover-bg) {
     position: relative !important;
     z-index: 2 !important;
 }
-
-
-
-/* Icon color variants */
 .desktop-feature-icon-wrap.blue { background: #eff6ff; color: #2563eb; }
 .desktop-feature-icon-wrap.purple { background: #f5f3ff; color: #7c3aed; }
 .desktop-feature-icon-wrap.teal { background: #ecfdf5; color: #059669; }
@@ -889,7 +789,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .desktop-feature-icon-wrap.green { background: #f0fdf4; color: #16a34a; }
 .desktop-feature-icon-wrap.violet { background: #faf5ff; color: #9333ea; }
 .desktop-feature-icon-wrap.indigo { background: #e0e7ff; color: #4f46e5; }
-
 .desktop-feature-icon-wrap {
     width: 50px;
     height: 50px;
@@ -901,7 +800,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin-bottom: 1.25rem;
     transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, box-shadow 0.3s ease;
 }
-
 .desktop-feature-title {
     font-size: 17px;
     font-weight: 700;
@@ -909,7 +807,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin-bottom: 0.5rem;
     transition: color 0.3s ease;
 }
-
 .desktop-feature-desc {
     font-size: 13.5px;
     color: var(--d-muted);
@@ -917,50 +814,38 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin-bottom: 0;
     transition: color 0.3s ease;
 }
-
-/* On Directional Hover: Text turns crisp white and icon container pops */
 .desktop-feature-card.is-hovered .desktop-feature-title {
     color: #ffffff !important;
 }
-
 .desktop-feature-card.is-hovered .desktop-feature-desc {
     color: rgba(255, 255, 255, 0.92) !important;
 }
-
 .desktop-feature-card.is-hovered .desktop-feature-icon-wrap {
     background: #ffffff !important;
     transform: scale(1.08) translateY(-2px);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
 }
-
-/* --- 6. TAILOR SHOPS NEAR YOU (#tailors-near-you) --- */
 .tailors-section {
-    padding: 30px 0 70px 0 !important;
+    padding: 30px 0 35px 0 !important;
     background: radial-gradient(circle at 50% 12%, rgba(99, 102, 241, 0.05) 0%, #ffffff 65%) !important;
     position: relative;
     overflow: hidden;
 }
-
-/* Fallback for legacy class if referenced anywhere */
 .tailors-bg-craft-decor,
 .tailors-craft-decoration,
 .tailors-bottom-wave {
     display: none !important;
 }
-
 .tailors-section .desktop-section-header {
     margin-bottom: 45px;
     position: relative;
     z-index: 2;
 }
-
 .tailors-slider-outer {
     position: relative;
     padding: 0 20px;
     z-index: 2;
 }
-
-/* Fallback flex layout when Slick is not initialized or loading */
 .tailors-slider:not(.slick-initialized) {
     display: flex !important;
     flex-wrap: wrap !important;
@@ -974,24 +859,19 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     min-width: 240px !important;
     width: 100% !important;
 }
-
-/* Slick initialized carousel layout */
 .tailors-slider.slick-initialized {
     display: block !important;
     overflow: visible !important;
 }
-
 .tailors-slider.slick-initialized .slick-list {
     overflow: visible !important;
     padding: 16px 0 8px 0 !important;
     margin: -8px 0 0 0 !important;
 }
-
 .tailors-slider.slick-initialized .slick-track {
     display: flex !important;
     align-items: stretch !important;
 }
-
 .tailors-slider.slick-initialized .slick-slide {
     height: auto !important;
     display: flex !important;
@@ -1000,14 +880,12 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     box-sizing: border-box !important;
     outline: none !important;
 }
-
 .tailors-slider.slick-initialized .slick-slide > div {
     width: 100%;
     height: 100%;
     display: flex;
     flex-direction: column;
 }
-
 .tailors-slider.slick-initialized .tailor-slide {
     display: flex !important;
     flex-direction: column !important;
@@ -1015,12 +893,9 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     width: 100% !important;
     outline: none !important;
 }
-
 .tailors-slider.slick-initialized .tailor-slide:nth-child(n+5) {
     display: flex !important;
 }
-
-/* --- Outlined Mobile Cards with Hover Effects (OKLCH, :has, bg-scroll) --- */
 .tailors-slider,
 .tailors-slider *,
 .slick-slide,
@@ -1037,8 +912,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     outline: none !important;
     -webkit-tap-highlight-color: transparent;
 }
-
-/* Alternating Card Rotations (Idle State) */
 .tailors-slider .slick-slide:nth-child(4n + 1) .tailor-slider-card,
 .tailors-slider .tailor-slide:nth-child(4n + 1) .tailor-slider-card {
     --card-rot: -1.8deg;
@@ -1055,8 +928,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .tailors-slider .tailor-slide:nth-child(4n + 4) .tailor-slider-card {
     --card-rot: 1.8deg;
 }
-
-/* Outlined Card Base */
 .tailor-slider-card {
     --card-rot: 0deg;
     position: relative;
@@ -1078,8 +949,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     cursor: pointer;
     will-change: transform, box-shadow;
 }
-
-/* Hover / Focus: aligns to 0deg, scales up & glows with rich floating shadow */
 .tailor-slider-card:hover,
 .tailor-slider-card:focus-within {
     transform: translateY(-9px) rotate(0deg) scale(1.025) !important;
@@ -1089,8 +958,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     box-shadow: 0 25px 50px -12px rgba(79, 70, 229, 0.28), 0 12px 24px -6px rgba(15, 23, 42, 0.12) !important;
     z-index: 15 !important;
 }
-
-/* Card Image & Background Scrolling Loop (@keyframes bg-scroll) */
 .tailor-slider-image {
     position: relative;
     height: 165px;
@@ -1098,7 +965,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     overflow: hidden;
     flex-shrink: 0;
 }
-
 .tailor-slider-image img {
     width: 100%;
     height: 135%;
@@ -1111,8 +977,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
     will-change: transform;
 }
-
-/* Staggered animation timings so adjacent cards scroll asynchronously */
 .tailor-slide:nth-child(2n) .tailor-slider-image img {
     animation-duration: 16s;
     animation-delay: -4s;
@@ -1125,7 +989,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     animation-duration: 18s;
     animation-delay: -2s;
 }
-
 @keyframes bg-scroll {
     0% {
         transform: translateY(0%);
@@ -1134,14 +997,11 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         transform: translateY(-24%);
     }
 }
-
-/* On Card Hover: smoothly pause vertical scroll and zoom slightly */
 .tailor-slider-card:hover .tailor-slider-image img,
 .tailor-slider-card:focus-within .tailor-slider-image img {
     animation-play-state: paused;
     transform: translateY(-12%) scale(1.06);
 }
-
 .tailor-slider-image::after {
     content: '';
     position: absolute;
@@ -1150,8 +1010,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     pointer-events: none;
     z-index: 2;
 }
-
-/* Floating Glass Badges */
 .tailor-card-badges {
     position: absolute;
     top: 12px;
@@ -1163,7 +1021,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     z-index: 4;
     pointer-events: none;
 }
-
 .badge-pill {
     padding: 4px 10px;
     border-radius: 20px;
@@ -1178,29 +1035,23 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     border: 1px solid rgba(255, 255, 255, 0.35);
 }
-
 .badge-featured {
     background: rgba(245, 158, 11, 0.92);
     color: #ffffff;
 }
-
 .badge-featured i {
     font-size: 10.5px;
     color: #fef08a;
 }
-
 .badge-verified {
     background: rgba(16, 185, 129, 0.92);
     color: #ffffff;
     margin-left: auto;
 }
-
 .badge-verified i {
     font-size: 10.5px;
     color: #d1fae5;
 }
-
-/* Shop Logo / Avatar Badge at Top-Right of Cover Photo */
 .tailor-avatar-badge {
     position: absolute;
     top: 12px;
@@ -1218,7 +1069,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     justify-content: center;
     transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-
 .tailor-slider-card:hover .tailor-avatar-badge {
     transform: scale(1.08);
 }
@@ -1228,7 +1078,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     height: 100%;
     object-fit: cover;
 }
-
 .tailor-avatar-initial {
     width: 100%;
     height: 100%;
@@ -1242,15 +1091,12 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     letter-spacing: 0.5px;
     text-transform: uppercase;
 }
-
-/* Card Body */
 .tailor-slider-body {
     padding: 16px 18px 16px 18px;
     display: flex;
     flex-direction: column;
     flex-grow: 1;
 }
-
 .tailor-card-name-row {
     display: flex;
     align-items: center;
@@ -1259,7 +1105,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin-bottom: 6px;
     min-height: 26px;
 }
-
 .tailor-slider-name {
     font-size: 15.5px;
     font-weight: 700;
@@ -1271,7 +1116,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     flex: 1;
     min-width: 0;
 }
-
 .tailor-slider-name a {
     color: #0f172a;
     text-decoration: none;
@@ -1302,8 +1146,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: #ffffff;
     font-size: 10px;
 }
-
-/* Owner & Rating Row Side-by-Side */
 .tailor-card-owner-row {
     display: flex;
     align-items: center;
@@ -1370,8 +1212,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: #ef4444;
     flex-shrink: 0;
 }
-
-/* Specialties Tags */
 .tailor-slider-specialties {
     display: flex;
     flex-wrap: wrap;
@@ -1401,8 +1241,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: #ffffff !important;
     transform: translateY(-1px);
 }
-
-/* Card Footer & Action Buttons */
 .tailor-slider-footer {
     margin-top: auto;
     padding-top: 14px;
@@ -1412,7 +1250,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     justify-content: space-between;
     gap: 8px;
 }
-
 .btn-card-primary {
     background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
     color: #ffffff !important;
@@ -1427,28 +1264,23 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
     box-shadow: 0 2px 6px rgba(79, 70, 229, 0.2);
 }
-
 .btn-card-primary:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 14px rgba(79, 70, 229, 0.35);
     color: #ffffff !important;
 }
-
 .btn-card-primary i {
     font-size: 10px;
     transition: transform 0.2s ease;
 }
-
 .btn-card-primary:hover i {
     transform: translateX(3px);
 }
-
 .tailor-quick-actions {
     display: flex;
     align-items: center;
     gap: 6px;
 }
-
 .btn-action-icon {
     width: 33px;
     height: 33px;
@@ -1490,8 +1322,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform: translateY(-2px) scale(1.08);
     box-shadow: 0 4px 10px rgba(22, 163, 74, 0.3);
 }
-
-/* Skeleton Loading Cards Adjustment */
 .tailor-slider-card.loading-skeleton {
     cursor: default;
     border-color: #edf2f7;
@@ -1507,8 +1337,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     0% { background-position: 200% 0; }
     100% { background-position: -200% 0; }
 }
-
-/* --- Slick Navigation Arrows Hidden --- */
 .tailors-slider .slick-prev,
 .tailors-slider .slick-next,
 .tailors-slider-outer .slick-prev,
@@ -1529,8 +1357,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .tailors-slider-outer .slick-next {
     right: -12px !important;
 }
-
-/* SVG Chevron Styling */
 .tailors-slider .slick-prev svg,
 .tailors-slider .slick-next svg,
 .slider-nav-circle svg {
@@ -1552,8 +1378,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     display: inline-block !important;
     transition: transform 0.25s ease, color 0.25s ease !important;
 }
-
-/* Arrow Hover & Active Animation */
 .tailors-slider .slick-prev:hover,
 .tailors-slider .slick-next:hover,
 .tailors-slider-outer .slick-prev:hover,
@@ -1626,10 +1450,8 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: var(--d-primary-hover);
     transform: translateY(-2px);
 }
-
-/* --- 7. WHY CHOOSE OUR PLATFORM? (#benefits) --- */
 .benefits-section {
-    padding: 105px 0 95px 0 !important;
+    padding: 45px 0 35px 0 !important;
     background-color: #f6f6ff !important;
     background-position: left center !important;
     background-size: cover !important;
@@ -1641,8 +1463,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     min-height: 460px;
     pointer-events: none;
 }
-
-/* Hide SVG overlay on desktop so the 3D tailor & sewing machine in the background banner shows through */
 .benefits-section .benefits-orbit-wrap img {
     opacity: 0;
     visibility: hidden;
@@ -1684,8 +1504,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     column-gap: 52px;
     perspective: 1000px;
 }
-
-/* Holographic 3D Interactive Card (Trading Card Depth & Iridescent Foil) */
 .desktop-benefit-item {
     position: relative;
     background: #ffffff;
@@ -1716,8 +1534,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         0 0 24px rgba(139, 92, 246, 0.18),
         inset 0 0 16px rgba(255, 255, 255, 0.8);
 }
-
-/* Layer 1: Iridescent Holographic Foil Sheen (Rainbow Gradient) */
 .desktop-benefit-item .holo-foil {
     position: absolute;
     inset: 0;
@@ -1740,8 +1556,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     mix-blend-mode: color-dodge;
     transition: opacity 0.35s ease;
 }
-
-/* Layer 2: Dynamic Specular Glare / Light Reflection Follows Cursor */
 .desktop-benefit-item .holo-glare {
     position: absolute;
     inset: 0;
@@ -1766,8 +1580,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .desktop-benefit-item:hover .holo-glare {
     opacity: 1;
 }
-
-/* Layer 3: Floating Icon Logo with True 3D Depth */
 .desktop-benefit-icon {
     position: relative;
     z-index: 4;
@@ -1792,8 +1604,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform: translateZ(44px) scale(1.08);
     box-shadow: 0 14px 28px rgba(79, 70, 229, 0.35);
 }
-
-/* Layer 4: Floating Title & Text Content */
 .desktop-benefit-content {
     position: relative;
     z-index: 3;
@@ -1821,24 +1631,14 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     line-height: 1.5;
     margin-bottom: 0;
 }
-
-/* =========================================================================
-   INTERACTIVE ORBIT ICON -> CARD ZOOM & SPOTLIGHT STATES
-   ========================================================================= */
-
-/* Smooth transitions for all cards */
 .desktop-benefit-item {
     transition: transform 0.45s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.4s ease, border-color 0.4s ease, opacity 0.35s ease, filter 0.35s ease !important;
 }
-
-/* Dim non-selected cards when one is actively selected */
 .benefits-grid.has-active-selection .desktop-benefit-item:not(.is-selected) {
     opacity: 0.38 !important;
     filter: grayscale(20%) !important;
     transform: perspective(900px) scale(0.96) translateZ(0) !important;
 }
-
-/* Active Zoomed Card */
 .desktop-benefit-item.is-selected {
     transform: perspective(900px) scale(1.025) translateY(-5px) translateZ(28px) !important;
     border-color: #7c3aed !important;
@@ -1877,8 +1677,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     0% { background-position: 0% 50%; }
     100% { background-position: 100% 50%; }
 }
-
-/* Active Orbit Icon State */
 .floating-icon.is-active-icon {
     transform: scale(1.36) !important;
     background: linear-gradient(145deg, #9333ea 0%, #4f46e5 100%) !important;
@@ -1901,9 +1699,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .floating-icon.is-active-icon .icon-tooltip::before {
     border-color: transparent transparent #4f46e5 transparent !important;
 }
-
-/* LEFT TAILOR ILLUSTRATION - REVOLVING PLANETARY ORBIT SYSTEM */
-
 .benefits-spacer-col {
     display: flex;
     align-items: center;
@@ -1921,8 +1716,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     justify-content: center;
     margin: 0 auto;
 }
-
-/* Ambient Pulse Wave */
 .orbit-glow-ring {
     position: absolute;
     top: 50%;
@@ -1955,8 +1748,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         transform: translate(-50%, -50%) scale(1.15);
     }
 }
-
-/* Decorative Orbit Background Rings */
 .orbit {
     position: absolute;
     border-radius: 50%;
@@ -1980,8 +1771,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin-top: -205px;
     margin-left: -205px;
 }
-
-/* Center Person with Aura Frame & Gentle Breath */
 .tailor-person-wrap {
     position: relative;
     z-index: 2;
@@ -2049,10 +1838,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .tailor-person:hover img {
     transform: scale(1.05);
 }
-
-/* =========================================================================
-   REVOLVING PLANETARY ORBIT TRACK (CIRCULAR REVOLUTION AROUND TAILOR)
-   ========================================================================= */
 .orbit-carousel-track {
     position: absolute;
     top: 50%;
@@ -2067,8 +1852,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     animation: spinOrbit 36s linear infinite;
     transform-origin: center center;
 }
-
-/* Pause revolution when hovering over visual or any icon */
 .tailor-visual:hover .orbit-carousel-track,
 .tailor-visual:hover .orbit-counter-rotate,
 .tailor-visual.orbit-paused .orbit-carousel-track,
@@ -2084,8 +1867,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         transform: rotate(360deg);
     }
 }
-
-/* Orbit Item: position on the circular path at its specific angle */
 .orbit-item {
     position: absolute;
     top: 50%;
@@ -2097,8 +1878,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform: rotate(var(--angle)) translateY(-205px);
     pointer-events: auto;
 }
-
-/* Counter-Rotation: keeps each icon facing upright during the revolution */
 .orbit-counter-rotate {
     width: 64px;
     height: 64px;
@@ -2121,8 +1900,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         transform: rotate(calc(-1 * var(--angle))) rotate(-360deg);
     }
 }
-
-/* Floating Icon Circles */
 .floating-icon {
     width: 64px;
     height: 64px;
@@ -2180,8 +1957,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     font-size: 22px !important;
     background: linear-gradient(145deg, #7c3aed 0%, #4f46e5 100%);
 }
-
-/* Tooltip Badge on Icon Hover */
 .floating-icon .icon-tooltip {
     position: absolute;
     bottom: -32px;
@@ -2218,8 +1993,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     visibility: visible;
     transform: translateX(-50%) translateY(0);
 }
-
-/* Decorative Dots Grid */
 .decoration-dots {
     position: absolute;
     bottom: 28px;
@@ -2238,18 +2011,14 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         display: none !important;
     }
 }
-
-/* --- 8. HOW IT WORKS SECTION (#how-it-works) --- */
 .how-it-works-section {
-    padding: 90px 0 100px 0 !important;
+    padding: 35px 0 40px 0 !important;
     background: #ffffff !important;
     position: relative;
     overflow: hidden;
 }
-
-/* Header */
 .hiw-section-header {
-    margin-bottom: 3.5rem;
+    margin-bottom: 2.5rem;
 }
 
 .hiw-eyebrow {
@@ -2274,11 +2043,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     max-width: 500px;
     margin: 0 auto;
 }
-
-/* Container */
-
-
-/* 4 Equal Cards Grid */
 .hiw-cards-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -2287,8 +2051,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     z-index: 2;
     perspective: 1000px;
 }
-
-/* Step Card Box - Pseudo-3D Interface with Illumination Effect */
 .hiw-step-box {
     position: relative;
     background: #ffffff;
@@ -2314,8 +2076,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .hiw-step-box.is-tilting {
     transition: transform 0.08s ease-out, box-shadow 0.2s ease, border-color 0.2s ease;
 }
-
-/* 1. Pseudo-element (::before) for Ambient Outer Light Bleed */
 .hiw-step-box::before {
     content: '';
     position: absolute;
@@ -2332,8 +2092,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transition: opacity 0.45s ease;
     pointer-events: none;
 }
-
-/* 2. The .darken Layer: Ambient Occlusion, Surface Depth & Shading Gradients */
 .hiw-step-box .darken {
     position: absolute;
     inset: 0;
@@ -2351,8 +2109,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         inset 0 -12px 28px rgba(124, 58, 237, 0.04);
     transition: box-shadow 0.4s ease;
 }
-
-/* 3. The .light-layer: Dynamic Specular Surface Illumination */
 .hiw-step-box .light-layer {
     position: absolute;
     inset: 0;
@@ -2370,8 +2126,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     mix-blend-mode: overlay;
     transition: opacity 0.4s ease;
 }
-
-/* 4. Illuminated Border Ring (::after on .light-layer) */
 .hiw-step-box .light-layer::after {
     content: '';
     position: absolute;
@@ -2389,8 +2143,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     mask-composite: exclude;
     pointer-events: none;
 }
-
-/* 5. The .lumen: Internal Glowing Light Emission behind the bubble */
 .hiw-step-box .lumen {
     position: absolute;
     top: 36%;
@@ -2410,8 +2162,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transition: opacity 0.45s ease, transform 0.45s ease;
     pointer-events: none;
 }
-
-/* Hover Elevation & Illumination Activation */
 .hiw-step-box:hover {
     transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-10px);
     border-color: rgba(167, 139, 250, 0.7);
@@ -2439,10 +2189,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         inset 0 2px 4px rgba(255, 255, 255, 1),
         inset 0 -14px 30px rgba(124, 58, 237, 0.08);
 }
-
-/* =========================================================================
-   ACTIVE SEQUENTIAL STEP STATE (When Step 1, 2, 3 or 4 is being guided)
-   ========================================================================= */
 .hiw-step-box.is-active-step {
     border-color: rgba(124, 58, 237, 0.75) !important;
     background: linear-gradient(180deg, #ffffff 0%, #faf8ff 100%) !important;
@@ -2491,8 +2237,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: #ffffff !important;
     box-shadow: 0 3px 10px rgba(124, 58, 237, 0.35) !important;
 }
-
-/* Dim non-active cards slightly during the tour */
 .hiw-cards-grid.is-touring .hiw-step-box:not(.is-active-step) {
     opacity: 0.72;
     transform: perspective(900px) translateY(0) scale(0.985);
@@ -2502,8 +2246,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     opacity: 1;
     transform: perspective(900px) translateY(-6px) scale(1);
 }
-
-/* 6. Card Content with True 3D Depth Layering */
 .hiw-card-content {
     position: relative;
     z-index: 3;
@@ -2523,8 +2265,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin-bottom: 18px;
     z-index: 4;
 }
-
-/* Step Number Badge */
 .hiw-badge {
     width: 38px;
     height: 38px;
@@ -2549,8 +2289,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform: translateZ(48px) scale(1.12);
     box-shadow: 0 8px 24px rgba(99, 102, 241, 0.6);
 }
-
-/* Glowing Icon Bubble */
 .hiw-icon-bubble {
     width: 90px;
     height: 90px;
@@ -2575,8 +2313,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     border-color: rgba(124, 58, 237, 0.4);
     box-shadow: 0 16px 32px rgba(124, 58, 237, 0.22);
 }
-
-/* Step Tag Pill */
 .hiw-step-tag {
     display: inline-flex;
     align-items: center;
@@ -2593,8 +2329,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform: translateZ(24px);
     transition: all 0.3s ease;
 }
-
-/* Typography */
 .hiw-step-heading {
     font-size: 17px;
     font-weight: 700;
@@ -2616,8 +2350,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     margin: 0;
     transform: translateZ(16px);
 }
-
-/* Step Progress Indicator Line at Card Bottom */
 .hiw-step-progress {
     position: absolute;
     bottom: 0;
@@ -2638,8 +2370,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     box-shadow: 0 0 10px rgba(124, 58, 237, 0.7);
     transition: width 0.06s linear;
 }
-
-/* Responsive Media Queries */
 @media (max-width: 991px) {
     .how-it-works-section {
         padding: 60px 0 70px 0 !important;
@@ -2663,9 +2393,8 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         font-size: 28px;
     }
 }
-/* --- 9. SEE IT IN ACTION SECTION (#screenshots) --- */
 .screenshots-section {
-    padding: 95px 0 105px 0 !important;
+    padding: 35px 0px !important;
     background: #f8faff !important;
     position: relative;
     overflow: hidden;
@@ -2709,8 +2438,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     position: relative;
     width: 100%;
 }
-
-/* Ambient backlight glow behind browser mockup */
 .action-preview-wrapper::before {
     content: '';
     position: absolute;
@@ -2782,8 +2509,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     color: #ffffff;
     transform: scale(1.1);
 }
-
-/* Auto-slider Progress Bar Line on active tab */
 .action-tab-btn .tab-progress-line {
     position: absolute;
     bottom: 0;
@@ -2802,8 +2527,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     width: 0% !important;
     opacity: 0;
 }
-
-/* Modern Browser / Dashboard Mockup Screen Frame */
 .action-preview-screen {
     position: relative;
     z-index: 1;
@@ -2821,8 +2544,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform: translateY(-3px);
     box-shadow: 0 32px 65px -12px rgba(79, 70, 229, 0.25), 0 14px 28px -6px rgba(0, 0, 0, 0.1);
 }
-
-/* Light shimmer sweep animation */
 .action-preview-screen::after {
     content: '';
     position: absolute;
@@ -2850,7 +2571,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     100% { left: 200%; }
 }
 
-/* Browser Mockup Top Bar */
 .action-mockup-header {
     background: #f8fafc;
     border-bottom: 1px solid #edf2f7;
@@ -2916,8 +2636,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     0% { transform: translateX(-50%) scale(1.03); }
     100% { transform: translateX(-50%) scale(1); }
 }
-
-/* Mockup Body with Image */
 .action-mockup-body {
     position: relative;
     padding: 0;
@@ -2959,8 +2677,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         transform: scale(1) translateY(0);
     }
 }
-
-/* Navigation Arrows - Outside the mockup frame */
 .action-screen-nav-btn {
     position: absolute;
     top: 50%;
@@ -2999,8 +2715,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .action-screen-nav-btn.next {
     right: -48px;
 }
-
-/* Details Panel */
 .action-details-panel {
     background: #ffffff;
     border: 1.5px solid #edf2f7;
@@ -3093,10 +2807,8 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .action-checklist li:hover i {
     transform: scale(1.2);
 }
-
-/* --- 10. WHAT OUR CUSTOMERS SAY (#testimonials) --- */
 .testimonials-section {
-    padding: 85px 0 !important;
+    padding: 35px 0 !important;
     background: #ffffff !important;
     position: relative;
     overflow: hidden;
@@ -3125,8 +2837,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     will-change: transform;
     width: 100%;
 }
-
-/* --- Halak-Dolak (Gentle Left-Right Floating & Swaying Keyframes) --- */
 @keyframes testimonialHalakDolak1 {
     0%, 100% {
         transform: translateY(0px) translateX(0px) rotate(0deg);
@@ -3191,8 +2901,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     will-change: transform;
     transform-origin: center center;
 }
-
-/* Staggered left-right halak-dolak swaying across the 3 visible cards */
 .desktop-testimonial-card:nth-child(3n+1) {
     animation: testimonialHalakDolak1 5.2s ease-in-out infinite;
 }
@@ -3294,8 +3002,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     max-width: 250px;
     line-height: 1.3;
 }
-
-/* --- Testimonials Navigation & Dots (Modern Minimalist Pill Design) --- */
 .testimonials-nav-control-group {
     display: flex;
     align-items: center;
@@ -3433,10 +3139,8 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         height: 8px;
     }
 }
-
-/* --- 11. LATEST BLOG ARTICLES SECTION (#blog) --- */
 .blog-section {
-    padding: 85px 0 95px 0 !important;
+    padding: 35px 0 !important;
     background: #f8faff !important;
     position: relative;
     overflow: visible;
@@ -3446,10 +3150,8 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 45px 32px;
-    padding: 30px 15px 45px 15px;
+    padding: 13px 15px 0px 15px;
 }
-
-/* Pure CSS Split Card Layout with Layered Hover Animation */
 .desktop-blog-card {
     position: relative;
     display: grid;
@@ -3467,8 +3169,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .desktop-blog-card:hover {
     z-index: 20;
 }
-
-/* Image & Text Panels overlap in default state */
 .desktop-blog-image-wrap {
     grid-area: card-stack;
     width: 100%;
@@ -3517,8 +3217,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     z-index: 3;
 }
-
-/* Default state overlay on image */
 .desktop-blog-image-overlay {
     position: absolute;
     inset: 0;
@@ -3558,8 +3256,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
 .desktop-blog-card:hover .desktop-blog-image-overlay {
     opacity: 0;
 }
-
-/* Panel 2: Text-Backed Panel (Ends cleanly 10px below Read More button - NO extra empty space) */
 .desktop-blog-body {
     grid-area: card-stack;
     width: 100%;
@@ -3678,31 +3374,22 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     transform: translateY(-2px);
     box-shadow: 0 6px 16px rgba(79, 70, 229, 0.38);
 }
-
-/* --- HOVER ANIMATION: Exactly 10px space below button, all extra white space eliminated --- */
-/* Image panel shifts UP-LEFT to 160px banner */
 .desktop-blog-card:hover .desktop-blog-image-wrap {
     height: 210px;
     transform: translate(-18px, -30px);
     box-shadow: -8px 16px 32px rgba(15, 23, 42, 0.22);
 }
-
-/* White card shifts DOWN-RIGHT, terminating exactly 10px below Read More button */
 .desktop-blog-card:hover .desktop-blog-body {
     transform: translate(18px, 35px);
     border-color: #c7d2fe;
     box-shadow: 12px 22px 42px rgba(79, 70, 229, 0.16), 0 4px 14px rgba(0, 0, 0, 0.04);
 }
-
-/* Responsive adjustments */
 @media (max-width: 991px) {
     .desktop-blog-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 45px 30px;
     }
 }
-
-/* The transition shifts to vertical-only on screens under 600px */
 @media (max-width: 600px) {
     .desktop-blog-grid {
         grid-template-columns: 1fr;
@@ -3727,10 +3414,8 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     }
 }
 
-
-/* --- 12. FINAL CALL TO ACTION (#final-cta) --- */
 .final-cta-section {
-    padding: 35px 0 0 0 !important;
+    padding:  0 0 0 !important;
     background: #ffffff !important;
     width: 100% !important;
     overflow: visible !important;
@@ -3965,8 +3650,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         font-size: 13px !important;
     }
 }
-
-/* --- 13. FOOTER SECTION --- */
 .footer-section {
     background: #ffffff !important;
     border-top: 1px solid #eef2f6 !important;
@@ -4144,46 +3827,38 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         display: flex !important;
         align-items: center !important;
     }
-
     .hero-section > .container {
         padding-left: 24px !important;
         padding-right: 24px !important;
     }
-
     .hero-section .hero-content-col {
         flex: 0 0 49%;
         max-width: 49%;
     }
-
     .hero-pill-badge {
         font-size: 9.5px;
         padding: 4px 11px;
         margin-bottom: 0.7rem;
         letter-spacing: 1px;
     }
-
     .hero-section .hero-title {
         font-size: 30px !important;
         line-height: 1.15 !important;
         margin-bottom: 0.4rem !important;
     }
-
     .hero-section .hero-subtitle {
         font-size: 15px !important;
         margin-bottom: 0.55rem !important;
     }
-
     .hero-section .hero-description {
         font-size: 12.5px !important;
         line-height: 1.5 !important;
         margin-bottom: 1rem !important;
     }
-
     .hero-buttons-wrap {
         gap: 8px;
         margin-bottom: 1.15rem;
     }
-
     .btn-hero-primary,
     .btn-hero-outline {
         padding: 8px 16px;
@@ -4312,17 +3987,14 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     .screenshots-section {
         overflow-x: clip;
     }
-
     .interactive-action-container {
         grid-template-columns: minmax(0, 1fr);
         gap: 24px;
     }
-
     .interactive-action-container > * {
         min-width: 0;
         max-width: 100%;
     }
-
     .action-tabs-list {
         flex-direction: row;
         justify-content: safe center;
@@ -4332,11 +4004,9 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         max-width: 100%;
         padding: 4px 2px 10px;
     }
-
     .action-tabs-list::-webkit-scrollbar {
         display: none;
     }
-
     .action-tab-btn {
         white-space: nowrap;
         padding: 12px clamp(11px, 1.8vw, 16px);
@@ -4344,12 +4014,10 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         border-radius: 13px;
         flex: 0 0 auto;
     }
-
     .action-tab-btn .tab-btn-content {
         gap: 8px;
         justify-content: center;
     }
-
     .action-tab-btn i {
         font-size: 14.5px;
     }
@@ -4446,44 +4114,37 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         margin-bottom: 6px !important;
         line-height: 1.24 !important;
     }
-
     .final-cta-desc {
         font-size: 11.5px !important;
         line-height: 1.45 !important;
         max-width: 360px !important;
         margin: 0 auto !important;
     }
-
     .final-cta-actions {
         align-items: flex-start !important;
         padding: 18px 0 !important;
         gap: 10px !important;
     }
-
     .final-cta-btns {
         gap: 8px !important;
         flex-wrap: nowrap !important;
     }
-
     .btn-cta-white,
     .btn-cta-transparent {
         padding: 7px 11px !important;
         font-size: 11.5px !important;
         white-space: nowrap !important;
     }
-
     .final-cta-checklist {
         flex-direction: column !important;
         gap: 5px !important;
         font-size: 11.5px !important;
     }
 }
-
 @media (max-width: 767px) {
     .desktop-section-header {
         margin-bottom: 2rem;
     }
-
     .desktop-section-title {
         font-size: 24px;
     }
@@ -4527,24 +4188,20 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         font-size: 13.5px !important;
         margin: 0 auto 1.5rem auto !important;
     }
-
     .hero-buttons-wrap {
         justify-content: center;
         margin-bottom: 1.8rem;
     }
-
     .btn-hero-primary,
     .btn-hero-outline {
         width: 100%;
         padding: 11px 20px;
         font-size: 14px;
     }
-
     .hero-stats-row {
         justify-content: center;
         gap: 16px;
     }
-
     .hero-stat-card {
         flex: 1 1 30%;
         min-width: 90px;
@@ -4552,135 +4209,108 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         text-align: center;
         gap: 6px;
     }
-
     .hero-image-wrap {
         margin-top: 2rem;
         max-width: 100%;
     }
-
     .about-section {
         padding: 50px 0 !important;
         text-align: center;
     }
-
     .about-content-col {
         padding-left: 0;
         margin-top: 1.5rem;
     }
-
     .about-content-col .desktop-section-title,
     .about-content-col .desktop-section-subtitle {
         text-align: center !important;
     }
-
     .about-pills-wrap {
         justify-content: center;
     }
-
     .features-section {
         padding: 40px 0 20px 0 !important;
     }
-
     .features-grid {
         grid-template-columns: 1fr;
         gap: 16px;
     }
-
     .tailors-section {
         padding: 20px 0 45px 0 !important;
     }
-
     .tailors-slider-outer {
         padding: 0 8px;
     }
-
     .slider-nav-circle {
         width: 38px !important;
         height: 38px !important;
     }
-
     .slider-nav-circle svg {
         width: 18px !important;
         height: 18px !important;
     }
-
     .tailors-slider .slick-prev,
     .tailors-slider-outer .slick-prev {
         left: -6px !important;
     }
-
     .tailors-slider .slick-next,
     .tailors-slider-outer .slick-next {
         right: -6px !important;
     }
-
     .tailor-slider-card {
         --card-rot: 0deg !important;
         transform: none !important;
         filter: none !important;
         opacity: 1 !important;
     }
-
     .tailors-slider:has(.tailor-slider-card:hover) .tailor-slider-card:not(:hover),
     .tailors-slider:has(.tailor-slider-card:focus-within) .tailor-slider-card:not(:focus-within) {
         opacity: 1 !important;
         filter: none !important;
         transform: none !important;
     }
-
     .benefits-section {
         padding: 50px 0 !important;
     }
-
     .benefits-grid {
         grid-template-columns: 1fr;
         gap: 14px;
     }
-
     .benefits-orbit-wrap {
         max-width: 300px;
         margin: 0 auto 1.5rem auto;
     }
-
     .how-it-works-section {
         padding: 50px 0 !important;
     }
-
     .how-it-works-flow {
         grid-template-columns: 1fr;
         gap: 24px;
     }
-
     .how-it-works-path-svg {
         display: none;
     }
-
     .screenshots-section {
         padding: 50px 0 !important;
     }
-
     .interactive-action-container {
         grid-template-columns: 1fr;
         gap: 20px;
     }
-
     .action-tabs-list {
         flex-direction: row;
         overflow-x: auto;
         padding-bottom: 8px;
         -webkit-overflow-scrolling: touch;
     }
-
     .action-tab-btn {
         padding: 10px 14px;
         font-size: 13px;
         white-space: nowrap;
     }
-
     .action-preview-screen {
         min-height: 220px;
     }
-
     .action-screen-nav-btn {
         width: 36px;
         height: 36px;
@@ -4692,41 +4322,32 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     .testimonials-section {
         padding: 50px 0 !important;
     }
-
-    
-
     .blog-section {
         padding: 50px 0 !important;
     }
-
     .desktop-blog-grid {
         grid-template-columns: 1fr;
         gap: 20px;
     }
-
     .final-cta-section {
         padding: 25px 0 0 0 !important;
     }
-
     .final-cta-card {
         padding: 0 !important;
         border-radius: 0 !important;
     }
-
     .final-cta-inner {
         grid-template-columns: 1fr !important;
         text-align: center !important;
         gap: 20px !important;
         padding: 24px 18px 28px 18px !important;
     }
-
     .final-cta-visual {
         justify-content: center !important;
         margin-top: -15px !important;
         height: auto !important;
         align-items: center !important;
     }
-
     .final-cta-visual img {
         height: auto !important;
         max-height: 180px !important;
@@ -4736,75 +4357,60 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         object-position: center !important;
         border-radius: 0 !important;
     }
-
     .final-cta-content {
         padding: 0 !important;
     }
-
     .final-cta-desc {
         margin: 0 auto !important;
     }
-
     .final-cta-title {
         font-size: 22px !important;
     }
-
     .final-cta-actions {
         align-items: center !important;
         padding: 0 !important;
         width: 100% !important;
     }
-
     .final-cta-btns {
         width: 100% !important;
         flex-direction: column !important;
         gap: 10px !important;
     }
-
     .btn-cta-white,
     .btn-cta-transparent {
         width: 100% !important;
         justify-content: center !important;
     }
-
     .final-cta-checklist {
         align-items: flex-start !important;
         font-size: 12px !important;
     }
-
 .footer-section {
         padding: 40px 0 20px 0 !important;
         text-align: center;
     }
-
     .footer-brand .brand-description {
         margin: 0 auto;
     }
-
     .footer-links .link-title {
         margin-top: 1.5rem;
         margin-bottom: 12px;
     }
-
     .footer-contact .contact-item {
         justify-content: center;
     }
-
     .footer-social-icons {
         justify-content: center;
     }
-
     .footer-bottom-row {
         flex-direction: column;
         text-align: center;
         gap: 12px;
     }
-
     .footer-legal-links {
         justify-content: center;
         gap: 14px;
     }
-
     .floating-get-channel {
         bottom: 16px;
         right: 16px;
@@ -4812,8 +4418,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
         font-size: 11px;
     }
 }
-
-/* Hero Title Solid Visibility Fix */
 .hero-section .hero-title,
 .hero-section .hero-title-serif,
 .hero-title,
@@ -4824,7 +4428,6 @@ body.home-page .navbar.sticky-top, .navbar.fixed-top {
     -webkit-text-fill-color: #0f172a !important;
     color: #0f172a !important;
 }
-
 .hero-section .hero-highlight {
     background: none !important;
     -webkit-background-clip: unset !important;

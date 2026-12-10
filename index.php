@@ -95,7 +95,7 @@ if (file_exists(__DIR__ . '/config/config.php')) {
         }
     }
     </style>
-    <link href="assets/css/desktop-redesign3.css?v=1793716001" rel="stylesheet">
+    <link href="assets/css/desktop-redesign4.css?v=1793716001" rel="stylesheet">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",

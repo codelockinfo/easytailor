@@ -2033,6 +2033,7 @@ if (file_exists(__DIR__ . '/config/config.php')) {
                                 ` : ''}
                                 <div class="tailor-slider-footer">
                                     <a href="tailor.php?id=${tailor.id}" class="btn-card-primary">
+                                        <i class="fas fa-eye"></i>
                                         <span>View Profile</span>
                                         <i class="fas fa-arrow-right"></i>
                                     </a>

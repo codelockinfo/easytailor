@@ -444,6 +444,152 @@ $seoOptions = [
         .back-to-home a:hover {
             opacity: 0.8;
         }
+        @media (min-width: 769px) {
+            #tailors-container .col-lg-4 {
+                flex: 0 0 25%;
+                max-width: 25%;
+            }
+            .tailor-card-img {
+                height: 170px;
+            }
+            .tailor-card {
+                border-radius: 18px;
+                overflow: hidden;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+                border: 1px solid #f1f5f9;
+                transition: all 0.25s ease;
+            }
+            .tailor-card:hover {
+                border-color: #818cf8;
+                box-shadow: 0 10px 28px rgba(91, 58, 238, 0.12);
+            }
+            .tailor-card:hover .tailor-name {
+                color: #5b3aee;
+            }
+            .tailor-card-body {
+                padding: 16px 18px;
+                display: grid;
+                grid-template-columns: 1fr auto;
+                align-items: center;
+                column-gap: 10px;
+            }
+            .tailor-name {
+                grid-column: 1 / -1;
+                grid-row: 1;
+                font-size: 16px;
+                font-weight: 700;
+                margin-bottom: 6px;
+            }
+            .tailor-owner {
+                grid-column: 1;
+                grid-row: 2;
+                font-size: 13px;
+                margin-bottom: 4px;
+            }
+            .tailor-owner i {
+                color: #4f46e5;
+            }
+            .tailor-location i {
+                color: #ef4444;
+            }
+            .rating {
+                grid-column: 2;
+                grid-row: 2;
+                justify-self: end;
+                background: #fef9c3;
+                color: #b45309;
+                padding: 3px 9px;
+                border-radius: 20px;
+                font-size: 12px;
+                font-weight: 600;
+                margin-bottom: 4px;
+                display: inline-flex;
+                align-items: center;
+                gap: 4px;
+            }
+            .rating-stars i:not(:first-child),
+            .rating-stars .far {
+                display: none;
+            }
+            .tailor-location {
+                grid-column: 1 / -1;
+                grid-row: 3;
+                font-size: 13px;
+                margin-bottom: 8px;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+            }
+            .tailor-description,
+            .specialties {
+                grid-column: 1 / -1;
+            }
+            .tailor-info {
+                display: contents;
+            }
+            .contact-buttons {
+                grid-column: 1 / -1;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                margin-top: 8px;
+                padding-top: 12px;
+                border-top: 1px solid #f1f5f9;
+            }
+            .contact-buttons .btn-view-profile {
+                margin-right: auto;
+                background: #5b3aee;
+                color: #fff !important;
+                border: none;
+                border-radius: 8px;
+                padding: 6px 14px;
+                font-size: 12.5px;
+                font-weight: 600;
+                width: auto;
+                height: auto;
+                display: inline-flex;
+                align-items: center;
+                transition: all 0.2s ease;
+            }
+            .contact-buttons .btn-view-profile:hover {
+                background: #4c2de0 !important;
+                transform: translateY(-1px);
+            }
+            .contact-buttons .btn-icon:not(.btn-view-profile) {
+                width: 32px;
+                height: 32px;
+                border-radius: 50%;
+                padding: 0;
+                border: none !important;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 13px;
+            }
+            .contact-buttons a[href^="tel:"] {
+                background: #eef2ff !important;
+                color: #4f46e5 !important;
+                transition: all 0.2s ease;
+            }
+            .contact-buttons a[href^="tel:"]:hover {
+                background: #4f46e5 !important;
+                color: #ffffff !important;
+                transform: translateY(-2px);
+            }
+            .contact-buttons a[href*="wa.me"],
+            .contact-buttons a[href*="whatsapp"] {
+                background: #ecfdf5 !important;
+                color: #16a34a !important;
+                transition: all 0.2s ease;
+            }
+            .contact-buttons a[href*="wa.me"]:hover,
+            .contact-buttons a[href*="whatsapp"]:hover {
+                background: #16a34a !important;
+                color: #ffffff !important;
+                transform: translateY(-2px);
+            }
+        }
+
         @media (max-width: 768px) {
             .page-header h1 {
                 font-size: 22px;
@@ -548,6 +694,12 @@ $seoOptions = [
                 margin-bottom: 4px !important;
                 font-size: 12px !important;
             }
+            .tailor-owner i {
+                color: #4f46e5;
+            }
+            .tailor-location i {
+                color: #ef4444;
+            }
             .rating {
                 grid-column: 1 !important;
                 grid-row: 4 !important;
@@ -586,6 +738,20 @@ $seoOptions = [
             .contact-buttons a[href*="wa.me"],
             .contact-buttons a[href*="whatsapp"] {
                 color: #16a34a !important;
+            }
+            .contact-buttons a[href^="tel:"]:hover,
+            .contact-buttons a[href^="tel:"]:active {
+                background: #4f46e5 !important;
+                color: #ffffff !important;
+                border-radius: 50% !important;
+            }
+            .contact-buttons a[href*="wa.me"]:hover,
+            .contact-buttons a[href*="wa.me"]:active,
+            .contact-buttons a[href*="whatsapp"]:hover,
+            .contact-buttons a[href*="whatsapp"]:active {
+                background: #16a34a !important;
+                color: #ffffff !important;
+                border-radius: 50% !important;
             }
             .page-header {
                 padding: 14px 0 18px;
@@ -669,6 +835,267 @@ $seoOptions = [
                 width: 100% !important;
                 max-width: 700px !important;
             }
+        }
+
+        /* Exact card styles matching index.php */
+        .tailor-slider-card {
+            position: relative;
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 12px 28px -6px rgba(15, 23, 42, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
+            transition: transform 0.42s cubic-bezier(0.2, 0.8, 0.2, 1),
+                        box-shadow 0.4s ease,
+                        border-color 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            cursor: pointer;
+            outline: none !important;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .tailor-slider-card:hover,
+        .tailor-slider-card:focus-within {
+            transform: translateY(-6px);
+            border-color: #818cf8 !important;
+            box-shadow: 0 25px 50px -12px rgba(79, 70, 229, 0.28), 0 12px 24px -6px rgba(15, 23, 42, 0.12) !important;
+        }
+        .tailor-slider-image {
+            position: relative;
+            height: 165px;
+            background: #f1f5f9;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+        .tailor-slider-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .tailor-slider-card:hover .tailor-slider-image img {
+            transform: scale(1.06);
+        }
+        .tailor-slider-image::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(15, 23, 42, 0.45) 0%, rgba(15, 23, 42, 0.08) 40%, transparent 70%);
+            pointer-events: none;
+            z-index: 2;
+        }
+        .tailor-card-badges {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            right: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 3;
+        }
+        .tailor-slider-body {
+            padding: 16px 18px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .tailor-card-name-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+            min-height: 26px;
+        }
+        .tailor-slider-name {
+            font-size: 15.5px;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 0;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            flex: 1;
+            min-width: 0;
+        }
+        .tailor-slider-name a {
+            color: #0f172a;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        .tailor-slider-card:hover .tailor-slider-name a {
+            color: #4f46e5;
+        }
+        .badge-verified-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: #ffffff;
+            padding: 2.5px 8px;
+            border-radius: 20px;
+            font-size: 10.5px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            box-shadow: 0 2px 6px rgba(16, 185, 129, 0.25);
+            flex-shrink: 0;
+            white-space: nowrap;
+        }
+        .tailor-card-owner-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 6px;
+            min-height: 24px;
+        }
+        .tailor-slider-owner {
+            font-size: 12.5px;
+            color: #64748b;
+            margin: 0;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            flex: 1;
+            min-width: 0;
+        }
+        .tailor-slider-owner i {
+            color: #818cf8;
+        }
+        .tailor-rating-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 3.5px;
+            background: #fffbeb;
+            color: #b45309;
+            border: 1px solid #fde68a;
+            padding: 2px 7px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 700;
+            flex-shrink: 0;
+            white-space: nowrap;
+        }
+        .tailor-rating-pill i {
+            color: #f59e0b;
+            font-size: 10px;
+        }
+        .tailor-rating-pill small {
+            color: #92400e;
+            font-size: 10.5px;
+            font-weight: 500;
+        }
+        .tailor-slider-location {
+            font-size: 12px;
+            color: #64748b;
+            margin-bottom: 12px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .tailor-slider-location i {
+            color: #ef4444;
+            flex-shrink: 0;
+        }
+        .tailor-slider-specialties {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: auto;
+            margin-bottom: 12px;
+            min-height: 24px;
+        }
+        .specialty-tag {
+            background: #f1f5f9;
+            color: #4338ca;
+            padding: 3px 9px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .tailor-slider-footer {
+            margin-top: auto;
+            padding-top: 14px;
+            border-top: 1px solid #f1f5f9;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .btn-card-primary {
+            background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+            color: #ffffff !important;
+            border-radius: 9px;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 7px 13px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 2px 6px rgba(79, 70, 229, 0.2);
+        }
+        .btn-card-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(79, 70, 229, 0.35);
+            color: #ffffff !important;
+        }
+        .btn-card-primary i {
+            font-size: 10px;
+            transition: transform 0.2s ease;
+        }
+        .btn-card-primary:hover .fa-arrow-right {
+            transform: translateX(3px);
+        }
+        .tailor-quick-actions {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-action-icon {
+            width: 33px;
+            height: 33px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12.5px;
+            padding: 0;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+            border: 1px solid transparent;
+        }
+        .btn-action-icon.btn-call {
+            background: #eff6ff;
+            color: #2563eb;
+            border-color: #dbeafe;
+        }
+        .btn-action-icon.btn-call:hover {
+            background: #2563eb;
+            color: #ffffff !important;
+            border-color: #2563eb;
+            transform: translateY(-2px) scale(1.08);
+            box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+        }
+        .btn-action-icon.btn-whatsapp {
+            background: #f0fdf4;
+            color: #16a34a;
+            border-color: #bbf7d0;
+        }
+        .btn-action-icon.btn-whatsapp:hover {
+            background: #16a34a;
+            color: #ffffff !important;
+            border-color: #16a34a;
+            transform: translateY(-2px) scale(1.08);
+            box-shadow: 0 4px 10px rgba(22, 163, 74, 0.3);
         }
     </style>
 </head>
@@ -1025,58 +1452,62 @@ $seoOptions = [
             let html = '<div class="row g-4">';
             
             tailors.forEach(tailor => {
-                const specialties = (tailor.specialties || []).slice(0, 3);
-                const stars = generateStars(tailor.rating);
-                
+                const specialties = (tailor.specialties || []).slice(0, 2);
+                const rating = tailor.rating ? parseFloat(tailor.rating).toFixed(1) : '5.0';
+                const reviewCount = tailor.total_reviews || 0;
+                const displayLocation = [tailor.city, tailor.state].filter(Boolean).join(', ') || formatTailorLocation(tailor);
+                const fullAddress = formatTailorLocation(tailor);
+                const shopName = tailor.shop_name || 'Tailor Shop';
+                const ownerName = tailor.owner_name || '';
+
                 html += `
                     <div class="col-md-6 col-lg-4">
-                        <div class="tailor-card" data-tailor-id="${tailor.id}" role="button" tabindex="0">
-                            <div class="tailor-image">
-                                <img src="${tailor.shop_image}" alt="${tailor.shop_name}" onerror="this.onerror=null; this.src='uploads/logos/default-shop.jpg';">
-                                ${tailor.is_featured ? '<span class="featured-badge"><i class="fas fa-star me-1"></i>Featured</span>' : ''}
-                                ${tailor.is_verified ? '<span class="verified-badge"><i class="fas fa-check-circle me-1"></i>Verified</span>' : ''}
+                        <div class="tailor-slider-card" data-tailor-id="${tailor.id}" role="button" tabindex="0" onclick="if (!event.target.closest('a, button')) window.location.href='tailor.php?id=${tailor.id}';">
+                            <div class="tailor-slider-image">
+                                <img src="${tailor.shop_image}" alt="${shopName}" onerror="this.onerror=null; this.src='uploads/logos/default-shop.jpg';">
+                                <div class="tailor-card-badges">
+                                    ${tailor.is_featured ? '<span class="featured-badge"><i class="fas fa-crown me-1"></i>Featured</span>' : ''}
+                                </div>
                             </div>
-                            <div class="tailor-card-body">
-                                <h3 class="tailor-name">${tailor.shop_name}</h3>
-                                <p class="tailor-owner"><i class="fas fa-user me-1"></i>${tailor.owner_name}</p>
-                                
-                                <div class="rating">
-                                    <span class="rating-stars">${stars}</span>
-                                    <span class="rating-number">${tailor.rating}</span>
-                                    <span class="rating-count">(${tailor.total_reviews} reviews)</span>
+                            <div class="tailor-slider-body">
+                                <div class="tailor-card-name-row">
+                                    <h4 class="tailor-slider-name" title="${shopName}">
+                                        <a href="tailor.php?id=${tailor.id}">${shopName}</a>
+                                    </h4>
+                                    ${tailor.is_verified ? '<span class="badge-verified-pill"><i class="fas fa-check-circle"></i> Verified</span>' : ''}
                                 </div>
-                                
-                                <div class="tailor-location">
-                                    <i class="fas fa-map-marker-alt"></i>
-                                    ${formatTailorLocation(tailor)}
+                                <div class="tailor-card-owner-row">
+                                    <p class="tailor-slider-owner" title="${ownerName}">
+                                        <i class="fas fa-user-tie me-1"></i>${ownerName}
+                                    </p>
+                                    <div class="tailor-rating-pill" title="${rating} out of 5 (${reviewCount} reviews)">
+                                        <i class="fas fa-star"></i>
+                                        <span>${rating}</span>
+                                        <small>(${reviewCount})</small>
+                                    </div>
                                 </div>
-                                
-                                <p class="tailor-description">${tailor.description || ''}</p>
-                                
+                                <p class="tailor-slider-location" title="${fullAddress}">
+                                    <i class="fas fa-map-marker-alt me-1 text-danger"></i>${displayLocation}
+                                </p>
                                 ${specialties.length > 0 ? `
-                                <div class="specialties">
-                                    ${specialties.map(s => `<span class="specialty-badge">${s}</span>`).join('')}
+                                <div class="tailor-slider-specialties">
+                                    ${specialties.map(s => `<span class="specialty-tag">${s}</span>`).join('')}
                                 </div>
                                 ` : ''}
-                                
-                                <div class="tailor-info">
-                                   
-                                    ${tailor.years_experience ? `
-                                    <div class="info-item">
-                                        <i class="fas fa-award"></i>
-                                        <span>${tailor.years_experience} years experience</span>
-                                    </div>
-                                    ` : ''}
-                                    
-                                <div class="contact-buttons">
-                                        <a href="tailor.php?id=${tailor.id}" class="btn btn-outline-primary btn-icon no-tailor-modal" title="View Profile" aria-label="View Profile">
-                                            <i class="fas fa-eye"></i>
-                                        </a>
-                                        <a href="tel:${tailor.phone}" class="btn btn-outline-primary btn-icon no-tailor-modal" title="Call" aria-label="Call">
+                                <div class="tailor-slider-footer">
+                                    <a href="tailor.php?id=${tailor.id}" class="btn-card-primary no-tailor-modal">
+                                        <i class="fas fa-eye"></i>
+                                        <span>View Profile</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <div class="tailor-quick-actions">
+                                        ${tailor.phone ? `
+                                        <a href="tel:${tailor.phone}" class="btn-action-icon btn-call no-tailor-modal" title="Call ${shopName}" aria-label="Call">
                                             <i class="fas fa-phone"></i>
                                         </a>
+                                        ` : ''}
                                         ${tailor.whatsapp ? `
-                                        <a href="https://wa.me/${tailor.whatsapp.replace(/[^0-9]/g, '')}" target="_blank" class="btn btn-success btn-icon no-tailor-modal text-white" title="WhatsApp" aria-label="WhatsApp">
+                                        <a href="https://wa.me/${tailor.whatsapp.replace(/[^0-9]/g, '')}" target="_blank" class="btn-action-icon btn-whatsapp no-tailor-modal" title="WhatsApp" aria-label="WhatsApp">
                                             <i class="fab fa-whatsapp"></i>
                                         </a>
                                         ` : ''}

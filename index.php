@@ -340,9 +340,6 @@ if (file_exists(__DIR__ . '/config/config.php')) {
             </div>
         </header>
         <div class="mob-hero">
-            <div class="mob-hero-badge">
-                <i class="fas fa-shield-alt"></i> #1 Tailoring Platform
-            </div>
             <h1 class="mob-hero-title">Manage & Grow<br>Your Tailoring Business</h1>
             <p class="mob-hero-sub">Smart billing, measurement storage, order tracking & online tailor discovery.</p>
 

@@ -457,22 +457,135 @@ $seoOptions = [
             }
 
             .filter-section {
-                padding: 15px;
+                padding: 12px;
+                margin-bottom: 14px;
+            }
+
+            .filter-header {
+                margin-bottom: 10px;
             }
 
             .filter-header h5 {
-                font-size: 18px;
+                font-size: 16px;
             }
 
+            .clear-filters {
+                font-size: 12px;
+                display: inline-flex;
+                align-items: center;
+                padding: 5px 10px;
+                border-radius: 8px;
+                background: #eef2ff;
+                border: 1px solid #c7d2fe;
+                color: #4f46e5;
+                font-weight: 600;
+                cursor: pointer;
+                text-decoration: none !important;
+            }
+
+            .filter-section .search {
+                margin-bottom: 8px;
+            }
+
+            .filter-section .form-label {
+                font-size: 12px;
+                margin-bottom: 3px;
+            }
+
+            .filter-section .form-control,
+            .filter-section .form-select {
+                font-size: 12.5px;
+                padding: 6px 10px;
+            }
+
+            .filter-section .row {
+                --bs-gutter-y: 8px;
+                --bs-gutter-x: 8px;
+            }
+
+            .filter-section .alert {
+                font-size: 11.5px;
+                padding: 8px 10px;
+                margin-top: 10px !important;
+                margin-bottom: 0;
+            }
+
+            .tailor-card-img {
+                height: 120px !important;
+            }
             .tailor-card-body {
-                padding: 15px;
-                text-align: center;
+                padding: 8px 10px !important;
+                text-align: left !important;
+                display: grid !important;
+                grid-template-columns: 1fr auto !important;
+                align-items: center !important;
+                column-gap: 8px !important;
             }
-            .rating, .tailor-location, .specialties, .contact-buttons {
-                justify-content: center;
+            .tailor-card-body > :not(.contact-buttons) {
+                grid-column: 1 !important;
             }
-            .info-item {
-                justify-content: center;
+            .rating, .tailor-location, .specialties, .info-item {
+                justify-content: flex-start !important;
+            }
+            .tailor-name {
+                grid-column: 1 / -1 !important;
+                grid-row: 1 !important;
+                margin-bottom: 4px !important;
+                font-size: 14px !important;
+            }
+            .tailor-owner {
+                grid-column: 1 / -1 !important;
+                grid-row: 2 !important;
+                margin-bottom: 4px !important;
+                font-size: 12px !important;
+            }
+            .tailor-location {
+                grid-column: 1 / -1 !important;
+                grid-row: 3 !important;
+                display: flex !important;
+                align-items: center !important;
+                gap: 5px !important;
+                margin-bottom: 4px !important;
+                font-size: 12px !important;
+            }
+            .rating {
+                grid-column: 1 !important;
+                grid-row: 4 !important;
+                align-self: center !important;
+                margin-bottom: 0 !important;
+                font-size: 12px !important;
+            }
+            .tailor-info {
+                display: contents !important;
+            }
+            .contact-buttons {
+                grid-column: 2 !important;
+                grid-row: 4 !important;
+                display: flex !important;
+                flex-direction: row !important;
+                justify-content: flex-end !important;
+                align-items: center !important;
+                align-self: center !important;
+                gap: 4px !important;
+                margin-top: 0 !important;
+                padding-top: 0 !important;
+                border-top: none !important;
+            }
+            .contact-buttons a,
+            .contact-buttons button {
+                width: 26px !important;
+                height: 26px !important;
+                min-width: 26px !important;
+                padding: 0 !important;
+                font-size: 14px !important;
+                background: transparent !important;
+                border: none !important;
+                box-shadow: none !important;
+            }
+            .contact-buttons .btn-whatsapp,
+            .contact-buttons a[href*="wa.me"],
+            .contact-buttons a[href*="whatsapp"] {
+                color: #16a34a !important;
             }
             .page-header {
                 padding: 14px 0 18px;

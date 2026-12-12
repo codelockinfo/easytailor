@@ -153,13 +153,13 @@ $currentYear = date('Y');
                         <?php 
                         $footerLogo = get_site_logo('footer', $basePath);
                         if (!empty($footerLogo)): ?>
-                            <img src="<?php echo htmlspecialchars($footerLogo); ?>" alt="TailorPro" style="max-height: 42px; width: auto; margin-bottom: 12px;">
+                            <img src="<?php echo htmlspecialchars($footerLogo); ?>" alt="TailorPro" style="max-width: 215px; width: auto; margin-bottom: 12px;">
                         <?php else: ?>
                             <span class="desktop-nav-brand"><i class="fas fa-cut me-1" style="color:#6366f1;"></i> Tai<span style="color:#6366f1;">lor</span></span>
                         <?php endif; ?>
                     </a>
                     <p class="brand-description">
-                        <?php echo htmlspecialchars(get_site_setting('seo_description', 'The complete tailoring management system for modern businesses. Digitalize your workflow and grow your business.')); ?>
+                        The complete tailoring management system for modern businesses. Digitalize your workflow and grow your business.
                     </p>
                     <?php 
                     $paymentLogo = get_site_logo('payment', $basePath);

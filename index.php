@@ -62,7 +62,7 @@ if (file_exists(__DIR__ . '/config/config.php')) {
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
-    <link href="assets/css/style17.css?v=1793774857" rel="stylesheet">
+    <link href="assets/css/style18.css?v=1793774857" rel="stylesheet">
     <style>
     @media (max-width: 767px) {
         .mobile-app-layout {
@@ -95,7 +95,7 @@ if (file_exists(__DIR__ . '/config/config.php')) {
         }
     }
     </style>
-    <link href="assets/css/desktop-redesign3.css?v=1793716001" rel="stylesheet">
+    <link href="assets/css/desktop-redesign4.css?v=1793716001" rel="stylesheet">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -328,7 +328,8 @@ if (file_exists(__DIR__ . '/config/config.php')) {
                     <i class="fas fa-bars"></i>
                 </button>
                 <a href="./" style="text-decoration:none;">
-                    <img src="uploads/logos/main-logo.png" alt="Tailor" class="mob-logo"
+                    <?php $mobileWebLogo = get_site_logo('website'); ?>
+                    <img src="<?php echo htmlspecialchars($mobileWebLogo); ?>" alt="Tailor Pro" class="mob-logo"
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
                     <span class="mob-logo-text" style="display:none;"><i class="fas fa-cut" style="font-size:18px;"></i> Tai<span>lo</span>r</span>
                 </a>

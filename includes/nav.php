@@ -389,9 +389,15 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
                 <i class="fas fa-bars"></i>
             </button>
             <a href="<?php echo $basePath; ?>./" style="text-decoration:none;">
-                <img src="<?php echo $basePath; ?>uploads/logos/main-logo.png" alt="Tailor" class="mob-logo"
-                     onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
-                <span class="mob-logo-text" style="display:none;"><i class="fas fa-cut" style="font-size:18px;"></i> Tai<span>lo</span>r</span>
+                <?php 
+                $webLogo = get_site_logo('website', $basePath);
+                if (!empty($webLogo)): ?>
+                    <img src="<?php echo htmlspecialchars($webLogo); ?>" alt="Tailor" class="mob-logo"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="mob-logo-text" style="display:none;"><i class="fas fa-cut" style="font-size:18px;"></i> Tai<span>lo</span>r</span>
+                <?php else: ?>
+                    <span class="mob-logo-text"><i class="fas fa-cut" style="font-size:18px;"></i> Tai<span>lo</span>r</span>
+                <?php endif; ?>
             </a>
         </div>
         <div class="mob-header-right">

@@ -320,21 +320,24 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
         padding-right: 16px !important;
     }
 }
-@media (max-width: 767px) {
-    .announcement-bar,
-    body.home-page .navbar {
+@media (min-width: 768px) {
+    .mob-header-global {
         display: none !important;
     }
-    body:not(.home-page) .site-header-sticky .navbar {
-        padding: 8px 0 !important;
+}
+@media (max-width: 767px) {
+    .announcement-bar,
+    .navbar {
+        display: none !important;
     }
-    body:not(.home-page) .desktop-nav-brand {
-        font-size: 22px !important;
-    }
-    body:not(.home-page) .d-lg-none .login-header-btn {
-        width: auto !important;
-        padding: 5px 14px !important;
-        font-size: 12px !important;
+    .mob-header-global {
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 16px;
+        background: #ffffff;
+        border-bottom: 1px solid #f1f5f9;
+        width: 100%;
     }
 }
 </style>
@@ -379,6 +382,25 @@ $googleAdSenseScript = '<script async src="https://pagead2.googlesyndication.com
 
 <!-- Sticky Navigation Header (ONLY header is sticky) -->
 <header class="site-header-sticky" id="siteHeaderSticky">
+    <?php if ($currentPage !== 'index.php'): ?>
+    <div class="mob-header mob-header-global">
+        <div class="mob-header-left">
+            <button class="mob-hamburger" onclick="openSiteDrawer()" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <a href="<?php echo $basePath; ?>./" style="text-decoration:none;">
+                <img src="<?php echo $basePath; ?>uploads/logos/main-logo.png" alt="Tailor" class="mob-logo"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                <span class="mob-logo-text" style="display:none;"><i class="fas fa-cut" style="font-size:18px;"></i> Tai<span>lo</span>r</span>
+            </a>
+        </div>
+        <div class="mob-header-right">
+            <a href="<?php echo $basePath; ?>tailors.php?city=Surat" class="mob-location-chip" style="text-decoration:none;">
+                <i class="fas fa-map-marker-alt"></i> Surat, Gujarat <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </div>
+    <?php endif; ?>
     <!-- Main Top Navbar (Responsive for Desktop, Tablet, and Mobile) -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-0" id="mainSiteNavbar">
         <div class="container">

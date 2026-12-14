@@ -16,7 +16,25 @@ try {
 }
 if (!$tableExists) {
     echo '<!DOCTYPE html>
-    <html><head><title>Setup Required</title></head>
+    <html><head><title>Setup Required</title>    <style>
+        #resultsSection .mob-tailor-card {
+            min-width: 0;
+            max-width: 100%;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        #resultsSection .mob-tailor-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        #resultsSection .mob-tailor-actions {
+            margin-top: auto;
+        }
+    </style>
+</head>
     <body style="font-family: Arial; text-align: center; padding: 50px;">
         <h1>Setup Required</h1>
         <p>The companies table needs to be created.</p>
@@ -1098,6 +1116,24 @@ $seoOptions = [
             box-shadow: 0 4px 10px rgba(22, 163, 74, 0.3);
         }
     </style>
+    <style>
+        #resultsSection .mob-tailor-card {
+            min-width: 0;
+            max-width: 100%;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        #resultsSection .mob-tailor-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        #resultsSection .mob-tailor-actions {
+            margin-top: auto;
+        }
+    </style>
 </head>
 <body>
     <?php require_once 'includes/nav.php'; ?>
@@ -1449,69 +1485,47 @@ $seoOptions = [
                 return;
             }
 
-            let html = '<div class="row g-4">';
+            let html = '<div class="row g-2 g-md-3">';
             
             tailors.forEach(tailor => {
                 const specialties = (tailor.specialties || []).slice(0, 2);
                 const rating = tailor.rating ? parseFloat(tailor.rating).toFixed(1) : '5.0';
-                const reviewCount = tailor.total_reviews || 0;
                 const displayLocation = [tailor.city, tailor.state].filter(Boolean).join(', ') || formatTailorLocation(tailor);
                 const fullAddress = formatTailorLocation(tailor);
                 const shopName = tailor.shop_name || 'Tailor Shop';
-                const ownerName = tailor.owner_name || '';
+                const primarySpecialty = specialties[0] || tailor.owner_name || 'Tailoring';
+                const profileUrl = `tailor.php?id=${tailor.id}`;
+                const whatsappClean = (tailor.whatsapp || '').replace(/[^0-9]/g, '');
 
                 html += `
-                    <div class="col-md-6 col-lg-4">
-                        <div class="tailor-slider-card" data-tailor-id="${tailor.id}" role="button" tabindex="0" onclick="if (!event.target.closest('a, button')) window.location.href='tailor.php?id=${tailor.id}';">
-                            <div class="tailor-slider-image">
-                                <img src="${tailor.shop_image}" alt="${shopName}" onerror="this.onerror=null; this.src='uploads/logos/default-shop.jpg';">
-                                <div class="tailor-card-badges">
-                                    ${tailor.is_featured ? '<span class="featured-badge"><i class="fas fa-crown me-1"></i>Featured</span>' : ''}
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="mob-tailor-card" data-tailor-id="${tailor.id}" onclick="window.location.href='${profileUrl}'" style="cursor:pointer;">
+                            <div class="mob-tailor-img" style="position:relative;">
+                                <img src="${tailor.shop_image || ''}" alt="${shopName}"
+                                     onerror="this.onerror=null; this.src='uploads/logos/default-shop.jpg';"
+                                     style="width:100%;height:100%;object-fit:cover;display:block;">
+                                <div class="mob-tailor-rating">
+                                    <i class="fas fa-star"></i> ${rating}
                                 </div>
                             </div>
-                            <div class="tailor-slider-body">
-                                <div class="tailor-card-name-row">
-                                    <h4 class="tailor-slider-name" title="${shopName}">
-                                        <a href="tailor.php?id=${tailor.id}">${shopName}</a>
-                                    </h4>
-                                    ${tailor.is_verified ? '<span class="badge-verified-pill"><i class="fas fa-check-circle"></i> Verified</span>' : ''}
+                            <div class="mob-tailor-body">
+                                <div class="mob-tailor-name" title="${shopName}">${shopName}</div>
+                                <div class="mob-tailor-specialty" title="${primarySpecialty}">${primarySpecialty}</div>
+                                <div class="mob-tailor-meta">
+                                    <span class="mob-tailor-dist" title="${fullAddress}"><i class="fas fa-map-marker-alt"></i> ${displayLocation || 'Nearby'}</span>
                                 </div>
-                                <div class="tailor-card-owner-row">
-                                    <p class="tailor-slider-owner" title="${ownerName}">
-                                        <i class="fas fa-user-tie me-1"></i>${ownerName}
-                                    </p>
-                                    <div class="tailor-rating-pill" title="${rating} out of 5 (${reviewCount} reviews)">
-                                        <i class="fas fa-star"></i>
-                                        <span>${rating}</span>
-                                        <small>(${reviewCount})</small>
-                                    </div>
-                                </div>
-                                <p class="tailor-slider-location" title="${fullAddress}">
-                                    <i class="fas fa-map-marker-alt me-1 text-danger"></i>${displayLocation}
-                                </p>
-                                ${specialties.length > 0 ? `
-                                <div class="tailor-slider-specialties">
-                                    ${specialties.map(s => `<span class="specialty-tag">${s}</span>`).join('')}
-                                </div>
-                                ` : ''}
-                                <div class="tailor-slider-footer">
-                                    <a href="tailor.php?id=${tailor.id}" class="btn-card-primary no-tailor-modal">
+                                <div class="mob-tailor-actions">
+                                    <a href="${profileUrl}" class="mob-tailor-action-btn dir no-tailor-modal" onclick="event.stopPropagation();" title="View Profile" aria-label="View Profile">
                                         <i class="fas fa-eye"></i>
-                                        <span>View Profile</span>
-                                        <i class="fas fa-arrow-right"></i>
                                     </a>
-                                    <div class="tailor-quick-actions">
-                                        ${tailor.phone ? `
-                                        <a href="tel:${tailor.phone}" class="btn-action-icon btn-call no-tailor-modal" title="Call ${shopName}" aria-label="Call">
-                                            <i class="fas fa-phone"></i>
-                                        </a>
-                                        ` : ''}
-                                        ${tailor.whatsapp ? `
-                                        <a href="https://wa.me/${tailor.whatsapp.replace(/[^0-9]/g, '')}" target="_blank" class="btn-action-icon btn-whatsapp no-tailor-modal" title="WhatsApp" aria-label="WhatsApp">
-                                            <i class="fab fa-whatsapp"></i>
-                                        </a>
-                                        ` : ''}
-                                    </div>
+                                    <a href="tel:${tailor.phone || '#'}" class="mob-tailor-action-btn call no-tailor-modal" onclick="event.stopPropagation();" title="Call ${shopName}" aria-label="Call">
+                                        <i class="fas fa-phone"></i>
+                                    </a>
+                                    ${whatsappClean ? `
+                                    <a href="https://wa.me/${whatsappClean}" target="_blank" rel="noopener noreferrer" class="mob-tailor-action-btn whatsapp no-tailor-modal" onclick="event.stopPropagation();" title="WhatsApp" aria-label="WhatsApp">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </a>
+                                    ` : ''}
                                 </div>
                             </div>
                         </div>
